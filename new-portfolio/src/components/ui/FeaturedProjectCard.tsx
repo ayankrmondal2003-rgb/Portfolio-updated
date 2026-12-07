@@ -21,6 +21,29 @@ export function FeaturedProjectCard({ project }: { project: FeaturedProject }) {
 
       <ProjectImage project={project} />
 
+      {project.gallery && project.gallery.length > 0 && (
+        <a
+          className="project-thumbs"
+          href={`#case-study-${project.slug}`}
+          aria-label={`View ${project.gallery.length} photos of ${project.title}`}
+        >
+          {project.gallery.slice(0, 4).map((photo) => (
+            <img
+              key={photo.src}
+              src={photo.src}
+              alt=""
+              width={photo.width}
+              height={photo.height}
+              loading="lazy"
+              decoding="async"
+            />
+          ))}
+          {project.gallery.length > 4 && (
+            <span className="project-thumbs-more mono">+{project.gallery.length - 4}</span>
+          )}
+        </a>
+      )}
+
       <div className="featured-copy">
         <p className="eyebrow">{project.category}</p>
         <h3 id={`title-${project.slug}`}>{project.title}</h3>

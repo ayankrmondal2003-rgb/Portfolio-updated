@@ -13,7 +13,8 @@ export interface FeaturedProject extends Project {
   status: "deployed" | "in-progress" | "prototype" | "concept" | "starter";
   statusLabel: string;
   category: string;
-  screenshot?: { src: string; alt: string; width: number; height: number };
+  screenshot?: { src: string; srcSet?: string; alt: string; width: number; height: number };
+  gallery?: { src: string; alt: string; width: number; height: number }[];
   evidence: {
     summary: string;
     sources: { label: string; url: string }[];

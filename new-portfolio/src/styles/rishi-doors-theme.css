@@ -117,7 +117,7 @@ body {
 }
 
 /* --------------------------------------------------------------------------
-   3. Top Navigation & Dynamic Local Clock Badge
+   3. Top Navigation
    -------------------------------------------------------------------------- */
 .nav-right-cluster {
   display: flex;
@@ -126,31 +126,17 @@ body {
   margin-left: auto;
 }
 
-.local-time-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
-  background: rgba(125, 125, 125, 0.08);
-  border: 1px solid var(--color-border-subtle);
-  border-radius: 20px;
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  color: var(--color-text-muted);
-}
-
-.live-clock-pulse {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--color-accent-emerald);
-  box-shadow: 0 0 8px var(--color-accent-emerald);
-  animation: clockBlink 2s infinite;
-}
-
-@keyframes clockBlink {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.4; transform: scale(0.85); }
+/* Desktop: centre the section links in the top bar */
+@media (min-width: 701px) {
+  .site-header .nav-container {
+    position: relative;
+  }
+  .site-header .navigation ul {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -1972,6 +1958,22 @@ html.dark .year-3d-digit-single {
   font-size: 13.5px;
   line-height: 1.6;
   color: var(--color-text-muted);
+}
+
+.milestone-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.milestone-photos img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--color-border-subtle);
 }
 
 /* --------------------------------------------------------------------------
@@ -3996,4 +3998,150 @@ html.dark .paper-hero-footer a {
 
 html.dark .paper-hero-footer a:hover {
   color: #ffffff !important;
+}
+
+/* CV PREVIEW (About section) */
+.cv-showcase-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cv-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  background: #d8c494;
+  color: #11140e !important;
+  border: 1px solid #d8c494;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.cv-button:hover { transform: translateY(-2px); background: #ebd9ad; }
+.cv-button-secondary { background: transparent; color: inherit !important; border-color: currentColor; }
+.cv-button-secondary:hover { background: rgba(216, 196, 148, 0.14); }
+html.light .cv-button { background: #3b5030; border-color: #3b5030; color: #ffffff !important; }
+html.light .cv-button:hover { background: #2c3d24; }
+html.light .cv-button-secondary { background: transparent; color: #3b5030 !important; border-color: #3b5030; }
+html.light .cv-button-secondary:hover { background: rgba(59, 80, 48, 0.08); }
+.cv-pages {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 24px;
+}
+.cv-pages a { display: grid; gap: 10px; text-decoration: none; }
+.cv-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 849;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+html.light .cv-pages img { border-color: rgba(0, 0, 0, 0.1); box-shadow: 0 12px 28px -10px rgba(0, 0, 0, 0.25); }
+.cv-pages a:hover img, .cv-pages a:focus-visible img { transform: translateY(-4px); box-shadow: 0 20px 44px rgba(0, 0, 0, 0.45); }
+.cv-pages .mono { font-size: 11px; letter-spacing: 0.12em; text-align: center; }
+@media (prefers-reduced-motion: reduce) {
+  .cv-button, .cv-pages img { transition: none; }
+  .cv-button:hover, .cv-pages a:hover img { transform: none; }
+}
+
+/* --------------------------------------------------------------------------
+   READABILITY PASS — every text meets WCAG AA contrast in both themes
+   -------------------------------------------------------------------------- */
+/* Light theme: deeper gold accent so small gold text stays readable on paper/white */
+html.light {
+  --color-accent-gold: #7d5c1f;
+  --color-accent: #7d5c1f;
+}
+html.light .section-heading .eyebrow > span,
+html.light .eyebrow > span:first-child,
+html.light .milestone-date,
+html.light .calendar-day-cell.is-highlighted-day,
+html.light .calendar-project-text,
+html.light .contact-status-badge {
+  color: #7d5c1f !important;
+}
+html.light .site-header .wordmark .text-accent,
+html.light .site-header.is-dark .wordmark .text-accent {
+  color: #7d5c1f !important;
+}
+html.light .paper-portrait figcaption .mono {
+  color: #45493d !important;
+}
+html.light .editorial-projects .project-status,
+html.light .editorial-projects .status-prototype {
+  color: #4a4f3f !important;
+}
+html.dark .editorial-projects .status-prototype {
+  color: #d3d6c8 !important;
+}
+/* Certificate cards stay dark in both themes, so their text stays light */
+html.light .credential-card .muted,
+html.light .credential-card p,
+html.light .credential-card .credential-copy p {
+  color: #d1d5db !important;
+}
+/* GitHub card: darker orange for text on light surfaces */
+html.light .github-status-chip .mono,
+html.light .github-overview-body .eyebrow,
+html.light .metric-val,
+html.light .github-eyebrow {
+  color: #b23c07 !important;
+}
+/* "Explore GitHub" button: white text needs a deeper orange in both themes */
+.github-main-btn,
+html.dark .github-main-btn,
+html.light .github-main-btn {
+  background: #b9470b !important;
+  color: #ffffff !important;
+}
+.github-main-btn:hover,
+html.dark .github-main-btn:hover,
+html.light .github-main-btn:hover {
+  background: #9a3a08 !important;
+}
+
+/* Case-study popup: paper surface in light mode (it stayed dark while its text turned dark) */
+html.light .case-study-dialog,
+html.light .case-study-toolbar {
+  background: #fbfaf6 !important;
+  color: #111111 !important;
+}
+html.light .case-study-dialog {
+  border-color: rgba(0, 0, 0, 0.14) !important;
+}
+html.light .case-study-dialog::backdrop {
+  background: rgba(20, 22, 18, 0.72);
+}
+html.light .editable-todo {
+  background: #f0eee6 !important;
+  border-color: #b9b49c !important;
+  color: #374151 !important;
+}
+html.light .case-study-close {
+  color: #111111 !important;
+  border-color: rgba(0, 0, 0, 0.2) !important;
+}
+html.light .case-study-dialog .project-status,
+html.light .case-study-dialog .technology-badge {
+  color: #3f4436 !important;
+}
+html.light .case-study-dialog .technology-badge {
+  border-color: rgba(0, 0, 0, 0.18) !important;
+}
+.screen-wireframe-header .screen-url-bar {
+  color: #a3a9b5 !important;
 }

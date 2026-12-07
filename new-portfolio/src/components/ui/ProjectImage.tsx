@@ -9,7 +9,7 @@ export function ProjectImage({ project, fullWidth = false }: { project: Featured
       {project.screenshot && !failed ? (
         <img
           src={project.screenshot.src}
-          srcSet={project.screenshot.src === "/projects/zenith.webp" ? "/projects/zenith-640.webp 640w, /projects/zenith-800.webp 800w, /projects/zenith.webp 1200w" : undefined}
+          srcSet={project.screenshot.srcSet}
           sizes={fullWidth ? "(max-width: 1120px) calc(100vw - 68px), 1048px" : "(max-width: 1023px) calc(100vw - 48px), 640px"}
           alt={project.screenshot.alt}
           width={project.screenshot.width}

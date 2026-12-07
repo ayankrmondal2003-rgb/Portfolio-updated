@@ -6,21 +6,21 @@ const source = "https://portfolio-ayankumar.vercel.app";
 export const portfolio: Portfolio = {
   profile: {
     name: "Ayan Kumar Mondal",
-    role: "AI / ML Developer & Full-Stack Builder",
+    role: "AI / ML Developer · 4× Hackathon Winner",
     education: "B.Tech CSE (AI & ML)",
     institution: "Haldia Institute of Technology",
     educationYears: "2025–2029",
     location: "Tamluk, West Bengal, India",
     email: "ayankr.mondal2003@gmail.com",
     biography:
-      "I'm Ayan, a B.Tech student at Haldia Institute of Technology, specializing in Artificial Intelligence and Machine Learning. I work across AI, web development, and IoT. I enjoy taking an idea from an early sketch to a working prototype, then testing and refining it.",
+      "I'm Ayan, a B.Tech CSE (AI & ML) student at Haldia Institute of Technology and a core member of Team 4 LOOPS. After nine hackathons without a win, we kept building — and went on to win Hack4Haldia '26, NASA Space Apps Challenge (Haldia), and Bug Busters: Code Kolkata 2026 at Jadavpur University (with Maitri), plus six finalist runs. I work across AI, full-stack web development, and IoT, and I enjoy taking an idea from an early sketch to a working product.",
     resume: {
-      url: "/Ayan-Kumar-Mondal-CV.jpg",
+      url: "/Ayan-Kumar-Mondal-CV.pdf",
     },
   },
   socials: [
     { label: "GitHub", url: "https://github.com/ayankrmondal2003-rgb" },
-    { label: "LinkedIn", url: "https://linkedin.com/in/ayan-kumar-mondal" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/ayan-kumar-mondal-931686392/" },
   ],
   featuredProjects,
   projects: [
@@ -30,18 +30,10 @@ export const portfolio: Portfolio = {
       description:
         "A diagnostic machine-learning model analyzing dysphonia (vocal impairment) metrics to classify neurodegenerative disease likelihood. Developed during HackArena at Haldia Institute of Technology.",
       technologies: ["Python", "Machine Learning", "SVM", "Random Forest", "FastAPI"],
-      repository: "https://github.com/ayankrmondal2003-rgb",
+      repository: "https://github.com/ayankrmondal2003-rgb/parkinson",
     },
     {
       id: "02",
-      title: "Voyage Hack4Haldia — Live Canvas",
-      description:
-        "A collaborative digital whiteboard scaffold designed for multi-participant real-time sketching rooms, built for the Hack4Haldia hackathon.",
-      technologies: ["JavaScript", "Python", "Flask", "Node.js", "Express"],
-      repository: "https://github.com/Voyage-Hack4Haldia-26/TEAM-B",
-    },
-    {
-      id: "03",
       title: "CartGuard — Smart Checkout Verifier",
       description:
         "An intelligent shopping assistant detecting cart inconsistencies and deceptive pricing in real time with high accessibility standards.",
@@ -49,38 +41,60 @@ export const portfolio: Portfolio = {
       repository: "https://github.com/ayankrmondal2003-rgb",
     },
     {
-      id: "04",
-      title: "Sanjeevani — Healthcare Coordination",
+      id: "03",
+      title: "Sanjeevani — Health for a Better Tomorrow",
       description:
-        "A healthcare resource planning concept coordinating emergency services, hospital occupancy, and critical patient logistics.",
+        "A healthcare resource planning concept coordinating emergency services, hospital occupancy, and critical patient logistics. Selected for the in-person final round of Hackyard Build 2026 at IIT Guwahati.",
       technologies: ["React", "TypeScript", "Node.js", "Healthcare ML"],
-      repository: "https://github.com/ayankrmondal2003-rgb",
+      repository: "https://github.com/ayankrmondal2003-rgb/Sanjeevani---Health-for-a-Better-Tomorrow",
+    },
+    {
+      id: "04",
+      title: "Aadhaar Anomaly & Fraud Detection (UIDAI Hackathon 2026)",
+      description:
+        "Unsupervised ML system using Isolation Forest on enrolment and update logs to flag high-risk locations and suspicious centres.",
+      technologies: ["Python", "scikit-learn", "Isolation Forest", "Pandas"],
+      repository: "https://github.com/ayankrmondal2003-rgb/UIDAI-HACKATHON-2026",
+    },
+    {
+      id: "05",
+      title: "Smart Parking System",
+      description:
+        "Arduino parking simulator with ultrasonic-triggered servo gates and real-time slot occupancy tracking, built in Tinkercad.",
+      technologies: ["C++", "Arduino", "Tinkercad", "Ultrasonic Sensors"],
+      repository: "https://github.com/ayankrmondal2003-rgb/Smart-Parking-System-Tinkercad",
     },
   ],
   skills: [
     {
       category: "Programming languages",
-      technologies: ["Python", "TypeScript", "JavaScript", "C", "C++"],
+      technologies: ["Python", "C++", "C", "Kotlin", "TypeScript", "JavaScript"],
       evidence:
         "Core languages applied across full-stack applications, machine learning pipelines, and systems programming.",
     },
     {
       category: "AI / ML technologies",
-      technologies: ["PyTorch", "Gemini", "Groq", "FastAPI", "OpenCV", "Swin Transformer"],
+      technologies: ["PyTorch", "TensorFlow", "scikit-learn", "OpenCV", "YOLO", "MediaPipe", "Swin Transformer", "GANs", "Gemini", "Groq", "NumPy", "Pandas"],
       evidence:
         "Deep learning models in PyTorch, Swin Transformers in Meghdrishti, and sub-second LLM inference with Groq & Gemini APIs.",
     },
     {
       category: "Frontend development",
-      technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "HTML", "CSS", "Chart.js"],
+      technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Three.js", "HTML", "CSS", "Chart.js"],
       evidence:
-        "Interactive interfaces in SETU and ZENITH, modern reactive component systems, and high-performance tactile UI animations.",
+        "Interactive interfaces in SETU, Type.e, and AeroAtlas, modern reactive component systems, and high-performance tactile UI animations.",
     },
     {
       category: "Backend & data",
-      technologies: ["Node.js", "FastAPI", "REST APIs", "Prisma", "SQLite", "WebSocket", "localStorage"],
+      technologies: ["Node.js", "Express", "FastAPI", "REST APIs", "Prisma", "PostgreSQL / PostGIS", "Firebase", "Socket.IO", "SQLite"],
       evidence:
         "Asynchronous FastAPI backends in Enterprise AI Interviewer, Node.js WebSocket synchronization, and Prisma database persistence.",
+    },
+    {
+      category: "Mobile development",
+      technologies: ["Kotlin", "Jetpack Compose", "Android", "Firebase", "FastAPI"],
+      evidence:
+        "Native Android safety app Maitri — winner at Bug Busters, Jadavpur University — with a three-second SOS, a moving 1 km responder radius, and push alerts.",
     },
     {
       category: "Development tools & DevOps",
@@ -97,43 +111,90 @@ export const portfolio: Portfolio = {
   ],
   achievements: [
     {
-      title: "TEJAS INDIA HACKATHON 2026",
-      kind: "Selected — 24H Offline Finale",
+      title: "BUG BUSTERS: CODE KOLKATA 2026",
+      kind: "🏆 Winner · Jadavpur University",
       detail:
-        "Advanced with SETU in the Bihar Tourism track to the 24-hour offline finale held at Government Engineering College, Jamui.",
+        "Won the 3-hour build challenge at Jadavpur University with Maitri, a community-powered Android safety app.",
+    },
+    {
+      title: "NASA SPACE APPS CHALLENGE 2026 — HALDIA",
+      kind: "🏆 Winner · 36H",
+      detail:
+        "Built AeroAtlas, an interactive Mars exploration and EVA mission-planning simulator, for the “Interplanetary Survival Guide: Martian Map” challenge.",
+    },
+    {
+      title: "HACK4HALDIA '26 (MLH × VOYAGE)",
+      kind: "🏆 Winner · Base to Scaled Project using AI Tools",
+      detail:
+        "Team 4 LOOPS' first hackathon win, with FUNBOARD — Live Whiteboard — after nine hackathons without one.",
+    },
+    {
+      title: "HACK DAY HALDIA × GRID COMMUNITY",
+      kind: "Special Mention · MLH Hacktoberfest",
+      detail:
+        "Recognised for Type.e, an arcade-inspired typing speed trainer with ghost racing and keyboard heatmaps.",
+    },
+    {
+      title: "HACKYARD BUILD 2026 — IIT GUWAHATI",
+      kind: "In-Person Finalist",
+      detail:
+        "SANJEEVANI selected for the in-person final round at IIT Guwahati from thousands of applicants.",
+    },
+    {
+      title: "CODEVOYAGE",
+      kind: "Top 35 / 850+ teams",
+      detail: "Made the 8-hour offline finals, building MatchVision, a football match-analytics system.",
+    },
+    {
+      title: "TEJAS INDIA HACKATHON 2026",
+      kind: "Final 30 / 750+ teams",
+      detail:
+        "Advanced with SETU in the Bihar Tourism track to the offline finale.",
+    },
+    {
+      title: "BUILD WITH BHARAT 2.0 — NIT DELHI",
+      kind: "Semi-Finalist · Top 50 / 1500+ teams",
+      detail:
+        "Reached the semi-final with KARIGAR, an artisan marketplace with an AI Trust Evidence Engine (organised by CodeVerse).",
     },
     {
       title: "ISRO BHARATIYA ANTARIKSH HACKATHON 2026",
-      kind: "Team TRINOVA",
+      kind: "Pre-Finalist",
       detail:
-        "Built Meghdrishti, an advanced GenAI and Swin Transformer satellite cloud-removal system for continuous earth observation.",
+        "Built Meghdrishti, a GenAI and Swin Transformer satellite cloud-removal system.",
     },
     {
       title: "VICODATHON 2026",
       kind: "48H Build · Team Vector",
       detail:
-        "Co-built the adaptive AI technical interviewer capable of dynamic reasoning and structured candidate evaluations in 48 hours.",
+        "Co-built an adaptive AI technical interviewer with dynamic follow-up questions and structured evaluations.",
     },
     {
       title: "HACKARENA 2025",
       kind: "Haldia Institute of Technology",
       detail:
-        "Developed the Parkinson’s disease predictive diagnostic model analyzing acoustic dysphonia biomarkers.",
-    },
-    {
-      title: "Hacktoberfest’26 — Special Thanks",
-      kind: "Open Source Recognition",
-      detail:
-        "Recognized for meaningful open-source contributions and community software development.",
-    },
-    {
-      title: "Team 4LOOPS Collaboration",
-      kind: "Core Team",
-      detail:
-        "Collaborating with Arpan Biswas, Aritra Adak, and Aritra Pal on hackathons, experiments, and technical ventures.",
+        "Developed a Parkinson’s disease prediction model analyzing acoustic dysphonia biomarkers.",
     },
   ],
   certificates: [
+    {
+      title: "Hacktoberfest Hack Day Haldia × Voyage — Base to Scaled Project using AI Tools",
+      issuer: "Hacktoberfest · MLH",
+      kind: "Winner • FUNBOARD Live Whiteboard",
+      image: "/certificates/hacktoberfest-base-to-scaled.jpg",
+    },
+    {
+      title: "Build with Bharat 2.0 — Semi-Finalist",
+      issuer: "CodeVerse · NIT Delhi",
+      kind: "Top 50 / 1500+ • KARIGAR",
+      image: "/certificates/build-with-bharat.jpg",
+    },
+    {
+      title: "CodeVoyage 2026 — Finalist",
+      issuer: "IEM · UEM Kolkata",
+      kind: "Top 35 / 850+ • 8H Finale",
+      image: "/certificates/codevoyage.jpg",
+    },
     {
       title: "The Joy of Computing using Python",
       issuer: "NPTEL",
@@ -172,10 +233,10 @@ export const portfolio: Portfolio = {
     },
   ],
   team: {
-    name: "4LOOPS",
+    name: "4 LOOPS",
     details:
-      "A collaborative team for building, learning, and competing together in national hackathons and software projects.",
-    members: ["Arpan Biswas", "Aritra Adak", "Ayan Kumar Mondal", "Aritra Pal"],
+      "Four friends building, learning, and competing together — 4× hackathon winners and 6× finalists in 2026.",
+    members: ["Arpan Biswas", "Ayan Kumar Mondal", "Aritra Adak", "Aritra Pal"],
   },
   experience: [
     {
@@ -193,11 +254,12 @@ export const portfolio: Portfolio = {
   ],
   provenance: {
     source,
-    accessed: "2026-11-09",
+    accessed: "2026-12-06",
     notes: [
       "Authentic portfolio data, project case studies, and credential assets imported directly from the user's live deployed portfolio.",
-      "CV document downloaded and linked to /Ayan-Kumar-Mondal-CV.jpg.",
+      "Two-page CV (PDF, December 2026) linked at /Ayan-Kumar-Mondal-CV.pdf.",
       "Credential gallery updated with official NPTEL, Udemy, TEJAS, ISRO, and VICODATHON certificates.",
+      "Hackathon wins, finalist runs, and new projects (AeroAtlas, KARIGAR, MatchVision, FUNBOARD) synced from LinkedIn posts on 2026-12-06.",
     ],
   },
   todos: {

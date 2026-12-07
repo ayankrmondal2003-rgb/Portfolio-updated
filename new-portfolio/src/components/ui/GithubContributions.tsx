@@ -301,12 +301,12 @@ export function GithubContributions({ username = "ayankrmondal2003-rgb" }: Githu
               <span className="metric-lbl mono">Contributions</span>
             </div>
             <div className="metric-box">
-              <span className="metric-val">20+</span>
+              <span className="metric-val">25+</span>
               <span className="metric-lbl mono">Repositories</span>
             </div>
             <div className="metric-box">
-              <span className="metric-val">4</span>
-              <span className="metric-lbl mono">Hackathons</span>
+              <span className="metric-val">4×</span>
+              <span className="metric-lbl mono">Hackathon wins</span>
             </div>
           </div>
 

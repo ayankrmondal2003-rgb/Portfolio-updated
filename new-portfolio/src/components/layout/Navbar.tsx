@@ -3,7 +3,6 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { navigation, portfolio } from "../../data/portfolio";
 import { useActiveSection } from "../../hooks/useActiveSection";
 import { Container } from "./Container";
-import { LocalTimeBadge } from "../ui/LocalTimeBadge";
 import { HangingRopeSwitch } from "../ui/HangingRopeSwitch";
 
 export function Navbar() {
@@ -100,7 +99,6 @@ export function Navbar() {
             </ul>
 
             <div className="nav-right-cluster">
-              <LocalTimeBadge />
               <a className="nav-github" href={portfolio.socials[0].url} target="_blank" rel="noreferrer">
                 GitHub <ArrowUpRight size={14} aria-hidden="true" />
               </a>

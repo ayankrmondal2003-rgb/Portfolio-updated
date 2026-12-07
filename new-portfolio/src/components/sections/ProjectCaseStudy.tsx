@@ -140,6 +140,7 @@ export function ProjectCaseStudy() {
               ["features", "Features"],
               ["architecture", "Architecture"],
               ["contribution", "My role"],
+              ...(project.gallery?.length ? [["photos", "Photos"]] : []),
               ["evidence", "Sources"],
             ].map(([id, label]) => (
               <button type="button" key={id} onClick={() => jumpTo(id)}>
@@ -211,6 +212,34 @@ export function ProjectCaseStudy() {
               <p className="editable-todo">{project.caseStudy.lessons}</p>
             </section>
           </div>
+          {project.gallery && project.gallery.length > 0 && (
+            <section id="study-photos" tabIndex={-1} className="case-study-gallery">
+              <h3>Photos / {project.gallery.length}</h3>
+              <div className="study-gallery-grid">
+                {project.gallery.map((photo) => (
+                  <a
+                    key={photo.src}
+                    href={photo.src}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${photo.alt} (opens full size in a new tab)`}
+                  >
+                    <figure>
+                      <img
+                        src={photo.src}
+                        alt={photo.alt}
+                        width={photo.width}
+                        height={photo.height}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      <figcaption className="mono muted">{photo.alt}</figcaption>
+                    </figure>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
           <section
             id="study-evidence"
             tabIndex={-1}

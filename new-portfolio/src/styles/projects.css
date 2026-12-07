@@ -309,3 +309,65 @@
     transform: translateX(3px);
   }
 }
+
+
+/* Photo strip under featured project media */
+.project-thumbs {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+.project-thumbs img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  transition: opacity 0.2s, transform 0.2s;
+}
+.project-thumbs:hover img {
+  opacity: 0.85;
+}
+.project-thumbs-more {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: calc((100% - 18px) / 4);
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 14px;
+}
+
+/* Case study photo gallery */
+.case-study-gallery {
+  margin-top: 40px;
+}
+.study-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.study-gallery-grid figure {
+  margin: 0;
+}
+.study-gallery-grid img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+}
+.study-gallery-grid figcaption {
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.45;
+}

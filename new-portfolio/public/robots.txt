@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://new-portfolio-two-amber.vercel.app/sitemap.xml
+Sitemap: https://portfolio-ayankumar.vercel.app/sitemap.xml

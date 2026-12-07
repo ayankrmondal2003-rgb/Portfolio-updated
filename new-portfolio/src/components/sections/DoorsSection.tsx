@@ -42,23 +42,53 @@ const DOORS_DATA: DisciplineDoor[] = [
     ],
     projects: [
       {
-        title: "ZENITH — Real-Time Typing Speed Platform",
+        title: "AeroAtlas — Mars EVA Mission Planner",
+        category: "3D WEB APP • 🏆 NASA SPACE APPS HALDIA WINNER",
+        description:
+          "Browser-based Mars exploration and EVA planning simulator with NASA-derived 3D terrain, oxygen-aware route planning, first-person helmet view, and a mission journal.",
+        tags: ["JavaScript", "Three.js", "Vite", "IndexedDB"],
+        demoUrl: "https://aeroatlas.onrender.com",
+        image: "/projects/aeroatlas.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/AeroAtlas",
+      },
+      {
+        title: "FUNBOARD — Live Whiteboard",
+        category: "COLLABORATIVE WEB APP • 🏆 HACK4HALDIA '26 WINNER",
+        description:
+          "AI-assisted live whiteboard and ideation studio that turns an early idea into an execution blueprint — Team 4 LOOPS' first hackathon win.",
+        tags: ["JavaScript", "Node.js", "Express", "AI planning"],
+        image: "/projects/funboard.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Voyage-Hack4Haldia-26_TEAM-B",
+      },
+      {
+        title: "Type.e — Arcade Typing Speed Trainer",
         category: "FULL-STACK WEB APPLICATION",
         description:
           "High-performance practice platform featuring speed and accuracy calculation, session analytics, custom test modes, and real-time multiplayer synchronization.",
         tags: ["JavaScript", "HTML5", "CSS3", "Node.js", "WebSockets", "Chart.js"],
         demoUrl: "https://typing-speed-trainer-xi.vercel.app",
         repoUrl: "https://github.com/ayankrmondal2003-rgb/Typing-Speed-Trainer",
-        image: "/projects/zenith.webp",
+        image: "/projects/type-e.webp",
       },
       {
         title: "SETU — Bihar Tourism Marketplace",
         category: "FULL-STACK WEB APPLICATION",
         description:
-          "Dual-sided tourism marketplace offering localized discovery, vendor booking flows, secure Razorpay checkout, and Gemini-powered travel itineraries.",
-        tags: ["React", "TypeScript", "Node.js", "Prisma", "Gemini", "Razorpay"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
-        repoUrl: "https://github.com/ayankrmondal2003-rgb",
+          "Tourism marketplace connecting travellers with Bihar's destinations, festivals, artisans, guides, and homestays, with an AI travel companion. Final 30 of 750+ teams at TEJAS India 2026.",
+        tags: ["React", "TypeScript", "Node.js", "Express", "Prisma", "Google Cloud"],
+        demoUrl: "https://setu-k66w.onrender.com",
+        image: "/projects/setu.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/SETU",
+      },
+      {
+        title: "KARIGAR — Stories You Can Hold",
+        category: "FULL-STACK MARKETPLACE • BUILD WITH BHARAT 2.0 SEMI-FINALIST",
+        description:
+          "Artisan-focused marketplace where makers share their craft, process, and story, with an AI Trust Evidence Engine for buyer transparency.",
+        tags: ["React", "Vite", "Python", "PostgreSQL"],
+        demoUrl: "https://karigar-24rr.onrender.com",
+        image: "/projects/karigar.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/karigar-web",
       },
     ],
   },
@@ -70,7 +100,7 @@ const DOORS_DATA: DisciplineDoor[] = [
     doorTrim: "#251b2e",
     doorWallShadow: "rgba(61, 45, 76, 0.4)",
     plaqueText: "APP DEVELOPER",
-    subtitle: "AI-POWERED SYSTEMS & BACKEND PIPELINES",
+    subtitle: "NATIVE ANDROID APPS, AI SYSTEMS & BACKENDS",
     checklist: [
       "AI model architecture & pipelines",
       "Low-latency REST / inference APIs",
@@ -80,13 +110,21 @@ const DOORS_DATA: DisciplineDoor[] = [
     ],
     projects: [
       {
+        title: "Maitri — Safety, Together",
+        category: "NATIVE ANDROID • 🏆 BUG BUSTERS, JADAVPUR UNIVERSITY — WINNER",
+        description:
+          "Community-powered personal-safety app with a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and Safety-PIN incident closure. Designed in Figma, built by Team 4 LOOPS.",
+        tags: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
+        image: "/projects/maitri.webp",
+      },
+      {
         title: "Enterprise AI Interviewer",
         category: "ADAPTIVE AI SCREENING • 48H BUILD",
         description:
           "Adaptive, AI-driven technical interviewer co-built during VICODATHON with Team Vector that dynamically evaluates candidates with real-time follow-up questioning.",
         tags: ["Python", "FastAPI", "Gemini", "Groq", "Docker"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
-        repoUrl: "https://github.com/ayankrmondal2003-rgb",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Vibecodethon",
       },
       {
         title: "Meghdrishti — Satellite Cloud-Removal System",
@@ -94,8 +132,18 @@ const DOORS_DATA: DisciplineDoor[] = [
         description:
           "Generative adversarial network augmented with Swin Transformers to synthesize clear ground details beneath cloud-obscured optical satellite imagery.",
         tags: ["Python", "PyTorch", "Swin Transformer", "FastAPI", "Docker"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
-        repoUrl: "https://github.com/ayankrmondal2003-rgb",
+        demoUrl: "https://meghdrishti.vercel.app",
+        image: "/projects/meghdrishti.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Meghdrishti",
+      },
+      {
+        title: "MatchVision — Football Match Analytics",
+        category: "COMPUTER VISION • CODEVOYAGE TOP 35",
+        description:
+          "Turns ordinary football footage into player tracking, possession, heatmaps, passing networks, and coach-ready tactical reports.",
+        tags: ["Python", "Computer Vision", "Object Tracking", "Analytics"],
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/MatchVision-Codevoyage_2",
+        image: "/projects/matchvision.webp",
       },
     ],
   },
@@ -120,10 +168,11 @@ const DOORS_DATA: DisciplineDoor[] = [
         title: "SETU — Tourism Discovery & Vendor Experience",
         category: "MARKETPLACE UX & BOOKING FLOWS",
         description:
-          "Comprehensive dual-sided experience connecting tourists with local guides and vendors with AI-assisted itinerary generation and seamless checkout.",
+          "Bilingual experience with separate Tourist, Vendor, and Admin views — discovery map, festival calendar, and vendor messaging designed for trust and accessibility.",
         tags: ["UX Research", "Figma", "Design Tokens", "Accessibility"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
-        repoUrl: "https://github.com/ayankrmondal2003-rgb",
+        demoUrl: "https://setu-k66w.onrender.com",
+        image: "/projects/setu.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/SETU",
       },
       {
         title: "CartGuard — Smart Checkout Assistant",
@@ -131,7 +180,6 @@ const DOORS_DATA: DisciplineDoor[] = [
         description:
           "Intelligent shopping assistant detecting cart inconsistencies and deceptive pricing in real time with high accessibility and legibility standards.",
         tags: ["Accessibility", "Tailwind CSS", "Micro-Interactions", "Design System"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
         repoUrl: "https://github.com/ayankrmondal2003-rgb",
       },
     ],
@@ -159,16 +207,14 @@ const DOORS_DATA: DisciplineDoor[] = [
         description:
           "High-impact pitch presentations, architectural system diagrams, and identity decks developed for TEJAS India, ISRO BAH, and Vicodathon finales.",
         tags: ["Pitch Decks", "System Diagrams", "Brand Identity", "Typography"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
         repoUrl: "https://github.com/ayankrmondal2003-rgb",
       },
       {
-        title: "Team 4LOOPS Visual Identity",
+        title: "Team 4 LOOPS Visual Identity",
         category: "COMMUNITY & TEAM BRANDING",
         description:
-          "Brand marks, social media identity assets, and technical publication visual graphics designed for Team 4LOOPS.",
+          "Brand marks, social media identity assets, and technical publication visual graphics designed for Team 4 LOOPS.",
         tags: ["Vector Design", "Brand Guidelines", "Social Media", "Illustrator"],
-        demoUrl: "https://github.com/ayankrmondal2003-rgb",
         repoUrl: "https://github.com/ayankrmondal2003-rgb",
       },
     ],
