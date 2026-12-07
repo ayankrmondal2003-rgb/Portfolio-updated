@@ -1,18 +1,207 @@
 import type { FeaturedProject } from "../types/portfolio";
 
 const githubUser = "https://github.com/ayankrmondal2003-rgb";
-const zenith = `${githubUser}/Typing-Speed-Trainer`;
+const typeE = `${githubUser}/Typing-Speed-Trainer`;
+const aeroAtlas = `${githubUser}/AeroAtlas`;
+const setu = `${githubUser}/SETU`;
+const karigar = `${githubUser}/karigar-web`;
+const meghdrishti = `${githubUser}/Meghdrishti`;
+const maitri = `${githubUser}/Maitri-app`;
+const funboard = `${githubUser}/Voyage-Hack4Haldia-26_TEAM-B`;
+const matchvision = `${githubUser}/MatchVision-Codevoyage_2`;
+const interviewer = `${githubUser}/Vibecodethon`;
+const linkedInActivity =
+  "https://www.linkedin.com/in/ayan-kumar-mondal-931686392/recent-activity/all/";
 
 export const featuredProjects: FeaturedProject[] = [
   {
     id: "01",
-    slug: "zenith",
-    title: "ZENITH",
+    slug: "aeroatlas",
+    title: "AeroAtlas",
+    category: "Mars Exploration & EVA Planner",
+    description:
+      "A browser-based Mars exploration and EVA mission-planning simulator. Winner of the NASA Space Apps Challenge 2026 — Haldia chapter (Interplanetary Survival Guide: Martian Map).",
+    status: "deployed",
+    statusLabel: "🏆 NASA Space Apps Haldia — Winner",
+    technologies: ["JavaScript", "Three.js", "Vite", "A* Pathfinding", "IndexedDB", "Python"],
+    repository: aeroAtlas,
+    demo: "https://aeroatlas.onrender.com",
+    screenshot: {
+      src: "/projects/aeroatlas.webp",
+      alt: "AeroAtlas pitch slide showing Martian terrain mapping, real NASA data, and smart route planning.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/aeroatlas/01.webp", alt: "AeroAtlas pitch slide: Martian terrain mapping with real NASA data and smart route planning.", width: 800, height: 453 },
+      { src: "/projects/gallery/aeroatlas/02.webp", alt: "AeroAtlas problem and user-journey slide for a safe Marswalk.", width: 800, height: 455 },
+      { src: "/projects/gallery/aeroatlas/03.webp", alt: "Team 4 LOOPS with fellow winners on stage at NASA Space Apps Challenge Haldia 2026.", width: 1400, height: 1051 },
+      { src: "/projects/gallery/aeroatlas/04.webp", alt: "Team 4 LOOPS celebrating with the winners' certificate.", width: 1400, height: 788 },
+      { src: "/projects/gallery/aeroatlas/05.webp", alt: "Winner trophy and certificate next to the AeroAtlas Mars globe demo.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/aeroatlas/06.webp", alt: "The team holding the NASA Space Apps trophy.", width: 1050, height: 1400 },
+      { src: "/projects/gallery/aeroatlas/07.webp", alt: "Webcraftzs winner announcement poster for Team 4 LOOPS.", width: 1120, height: 1400 },
+    ],
+    evidence: {
+      summary:
+        "Winning project of NASA Space Apps Challenge 2026, Haldia chapter (36-hour build) with Team 4 LOOPS. Features checked against the project README.",
+      sources: [
+        { label: "Project README", url: `${aeroAtlas}/blob/main/README.md` },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-06",
+    },
+    caseStudy: {
+      problem:
+        "A scientifically interesting spot on Mars is not automatically a feasible EVA target. A straight line on a map can't explain climbing effort, oxygen use, or the reserve needed to get back.",
+      solution:
+        "One connected browser app that goes from a Mars globe down into Jezero Crater, plans terrain- and oxygen-aware routes, then lets you follow the astronaut from above or through a first-person helmet view.",
+      features: [
+        "Globe → crater → Marswalk → helmet view while keeping geographic context.",
+        "Terrain-aware and oxygen-aware A* route planning with return checks.",
+        "Editable EVA assumptions with a ready / caution / no-go readiness gauge.",
+        "EVA Journal that records simulated movement and exports PNG reports.",
+        "Archived MEDA weather (Perseverance) and NASA DONKI solar advisories.",
+      ],
+      architecture: [
+        "Client-side JavaScript app built with Vite; Three.js renders globe and terrain.",
+        "Python terrain pipeline prepares NASA-derived heightmaps and imagery.",
+        "IndexedDB stores mission history locally — no cloud account needed.",
+        "Optional serverless proxy for NASA DONKI space-weather data.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS during the 36-hour NASA Space Apps Challenge, from idea and route-planning logic to the final demo.",
+      challenges:
+        "Turning large scientific datasets into a smooth in-browser 3D experience while being honest about missing data and model limits.",
+      lessons:
+        "How to scope an ambitious idea into a working demo under a 36-hour deadline, and how to present scientific data clearly to non-experts.",
+    },
+  },
+  {
+    id: "02",
+    slug: "maitri",
+    title: "Maitri",
+    category: "Android Community Safety App",
+    description:
+      "A community-powered Android personal-safety app — “Here for you. Safety, together.” Winner of Bug Busters: Code Kolkata 2026 at Jadavpur University.",
+    status: "prototype",
+    statusLabel: "🏆 Bug Busters, Jadavpur — Winner",
+    technologies: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
+    repository: maitri,
+    screenshot: {
+      src: "/projects/maitri.webp",
+      alt: "Maitri running on a laptop during Bug Busters: Code Kolkata 2026 at Jadavpur University.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/maitri/01.webp", alt: "Building Maitri during the 3-hour Bug Busters challenge at Jadavpur University.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/maitri/02.webp", alt: "Team 4 LOOPS with the Bug Busters: Code Kolkata 2026 winners' trophy.", width: 1400, height: 788 },
+      { src: "/projects/gallery/maitri/03.webp", alt: "Team 4 LOOPS at Jadavpur University after winning with Maitri.", width: 1400, height: 788 },
+    ],
+    evidence: {
+      summary:
+        "Winning project at Bug Busters: Code Kolkata 2026, Jadavpur University (3-hour build) with Team 4 LOOPS. Features checked against the project README.",
+      sources: [
+        { label: "Project README", url: `${maitri}/blob/main/README.md` },
+        { label: "Figma design", url: "https://www.figma.com/design/Tsvh9SuF1INsZyS7EEnTFr/maitri?node-id=0-1" },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-06",
+    },
+    caseStudy: {
+      problem:
+        "In an emergency, a person may struggle to explain where they are, reach trusted contacts, or find someone nearby who can help — and a static alert doesn't follow a person who is moving.",
+      solution:
+        "A native Android app built around a deliberate three-second SOS, a moving 1 km nearby-responder radius, an opt-in trusted circle, and privacy-controlled location sharing.",
+      features: [
+        "Three-second press-and-hold SOS to avoid accidental alerts.",
+        "Discovers available volunteers within a moving 1,000 m radius.",
+        "Opt-in trusted circle that receives alerts and authorised location updates.",
+        "Precise coordinates released only after a responder explicitly accepts.",
+        "Incidents closed with a server-validated Safety PIN.",
+      ],
+      architecture: [
+        "Native Android app written in Kotlin, designed first in Figma.",
+        "FastAPI backend for incidents, responders, and location updates.",
+        "Firebase for identity and push notifications.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS (Arpan Biswas, Aritra Adak, Aritra Pal) — Maitri won Bug Busters: Code Kolkata 2026 at Jadavpur University.",
+      challenges:
+        "Building something meaningful in just 3 hours while keeping safety and privacy decisions sensible.",
+      lessons:
+        "Quick decisions, clear scope, and teamwork win short hackathons. Maitri is a beta prototype, not a certified emergency service.",
+    },
+  },
+  {
+    id: "03",
+    slug: "funboard",
+    title: "FUNBOARD",
+    category: "Live Whiteboard & AI Ideation Studio",
+    description:
+      "An AI-assisted live whiteboard that turns an early idea into an execution blueprint. Team 4 LOOPS' first hackathon win — Hack4Haldia '26 (MLH × Voyage) — plus the “Base to Scaled Project using AI Tools” award.",
+    status: "prototype",
+    statusLabel: "🏆 Hack4Haldia '26 — Winner",
+    technologies: ["JavaScript", "Node.js", "Express", "AI-assisted planning"],
+    repository: funboard,
+    screenshot: {
+      src: "/projects/funboard.webp",
+      alt: "Team 4 LOOPS building FUNBOARD at Hack4Haldia '26.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/funboard/01.webp", alt: "Team 4 LOOPS building FUNBOARD at Hack4Haldia '26.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/02.webp", alt: "Coding through the night at Hack4Haldia '26.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/03.webp", alt: "The team pairing on FUNBOARD features.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/04.webp", alt: "Final fixes before the FUNBOARD demo.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/05.webp", alt: "Team 4 LOOPS with participants after winning Hack4Haldia '26.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/06.webp", alt: "All Hack4Haldia '26 participants together.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/funboard/07.webp", alt: "Hacktoberfest certificate: Base to Scaled Project using AI Tools — Team B: Live Whiteboard.", width: 1400, height: 990 },
+      { src: "/projects/gallery/funboard/08.webp", alt: "Hacktoberfest 2026 swag from Hack4Haldia.", width: 960, height: 1280 },
+    ],
+    evidence: {
+      summary:
+        "Winning project at Hack4Haldia '26 (Hacktoberfest Hack Day Haldia × Voyage, an MLH event), with the “Base to Scaled Project using AI Tools” certificate.",
+      sources: [
+        { label: "Project repository", url: funboard },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-06",
+    },
+    caseStudy: {
+      problem:
+        "Coming up with an idea is only the start — breaking it into requirements, a roadmap, and tasks is the hard part, and it usually happens across scattered tools.",
+      solution:
+        "One visual workspace where a team can sketch, brainstorm, and use AI-assisted planning to turn a concept into stages, milestones, and tasks.",
+      features: [
+        "Live collaborative whiteboard for visual ideation.",
+        "AI-assisted planning to structure ideas and next steps.",
+        "Execution blueprints with stages, milestones, and tasks.",
+        "Central workspace that keeps planning in one place.",
+      ],
+      architecture: [
+        "JavaScript client for the whiteboard and planning views.",
+        "Node.js / Express backend for rooms and planning data.",
+        "AI-supported workflow for generating structured blueprints.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS (Arpan Biswas, Aritra Adak, Aritra Pal) during Hack4Haldia '26.",
+      challenges:
+        "Scoping a collaborative, AI-assisted tool into a working demo within a single hackathon.",
+      lessons:
+        "After nine hackathons without a win, persistence and teamwork mattered as much as the code.",
+    },
+  },
+  {
+    id: "04",
+    slug: "type-e",
+    title: "Type.e",
     category: "Typing Speed Trainer",
     description:
-      "A typing practice platform with speed and accuracy tracking, session analytics, and targeted practice. Published as Type e.",
+      "An arcade-inspired typing speed trainer with ghost racing, keyboard heatmaps, session analytics, and programming challenges. Special Mention at Hack Day Haldia × GRID Community (MLH Hacktoberfest).",
     status: "deployed",
-    statusLabel: "Deployed frontend",
+    statusLabel: "Special Mention · GRID × MLH",
     technologies: [
       "JavaScript",
       "HTML",
@@ -21,23 +210,28 @@ export const featuredProjects: FeaturedProject[] = [
       "WebSocket",
       "Chart.js",
     ],
-    repository: zenith,
+    repository: typeE,
     demo: "https://typing-speed-trainer-xi.vercel.app",
     screenshot: {
-      src: "/projects/zenith.webp",
-      alt: "Type e typing trainer home screen with practice difficulty, duration, and mode controls.",
+      src: "/projects/type-e.webp",
+      srcSet: "/projects/type-e-640.webp 640w, /projects/type-e-800.webp 800w, /projects/type-e.webp 1200w",
+      alt: "Type.e typing trainer home screen with practice difficulty, duration, and mode controls.",
       width: 1200,
       height: 675,
     },
+    gallery: [
+      { src: "/projects/gallery/type-e/01.webp", alt: "Participants at Hack Day Haldia × GRID Community, where Type.e earned a Special Mention.", width: 1400, height: 788 },
+      { src: "/projects/gallery/type-e/02.webp", alt: "Hacktoberfest 2026 T-shirts and event badge from Hack Day Haldia.", width: 1400, height: 1050 },
+    ],
     evidence: {
       summary:
         "Live frontend inspected. Features and architecture checked against README, typing-engine.js, session-analytics.js, script.js, and package.json.",
       sources: [
-        { label: "Project README", url: `${zenith}/blob/main/README.md` },
-        { label: "Typing engine", url: `${zenith}/blob/main/typing-engine.js` },
+        { label: "Project README", url: `${typeE}/blob/main/README.md` },
+        { label: "Typing engine", url: `${typeE}/blob/main/typing-engine.js` },
         {
           label: "Session analytics",
-          url: `${zenith}/blob/main/session-analytics.js`,
+          url: `${typeE}/blob/main/session-analytics.js`,
         },
       ],
       checked: "2026-11-09",
@@ -71,52 +265,72 @@ export const featuredProjects: FeaturedProject[] = [
     },
   },
   {
-    id: "02",
+    id: "05",
     slug: "setu",
     title: "SETU",
-    category: "Tourism Marketplace",
+    category: "Bihar Tourism Marketplace",
     description:
-      "A dual-sided tourism platform connecting tourists with local vendors, guides, and AI-generated travel itineraries with Gemini. Selected for the TEJAS INDIA 2026 24h offline finale.",
-    status: "in-progress",
-    statusLabel: "Tejas 24H Offline Finalist",
+      "A tourism marketplace connecting travellers with Bihar's destinations, festivals, local artisans, guides, and homestays, with an AI travel companion. Final 30 of 750+ teams at TEJAS India Hackathon 2026.",
+    status: "deployed",
+    statusLabel: "TEJAS India · Final 30 / 750+",
     technologies: [
       "React",
       "TypeScript",
+      "Vite",
+      "Tailwind CSS",
       "Node.js",
+      "Express",
       "Prisma",
-      "Gemini",
-      "Razorpay",
+      "Google Cloud",
     ],
-    repository: githubUser,
+    repository: setu,
+    demo: "https://setu-k66w.onrender.com",
+    screenshot: {
+      src: "/projects/setu.webp",
+      alt: "SETU landing page — Bridges to Bihar's Ancient Soul.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/setu/01.webp", alt: "SETU landing page — Bridges to Bihar's Ancient Soul.", width: 1400, height: 631 },
+      { src: "/projects/gallery/setu/02.webp", alt: "SETU festival page for the Vishnudham Mahotsav.", width: 1400, height: 626 },
+      { src: "/projects/gallery/setu/03.webp", alt: "SETU festival detail for the Harihar Kshetra Sonpur Mela.", width: 1400, height: 577 },
+      { src: "/projects/gallery/setu/04.webp", alt: "SETU marketplace of Bihar tourism offerings.", width: 1400, height: 632 },
+      { src: "/projects/gallery/setu/05.webp", alt: "SETU sign-in screen over a Bihar heritage illustration.", width: 1400, height: 631 },
+      { src: "/projects/gallery/setu/06.webp", alt: "SETU role selection between tourist and vendor.", width: 1400, height: 613 },
+      { src: "/projects/gallery/setu/07.webp", alt: "TEJAS India Hackathon 2026 participant badges.", width: 960, height: 1280 },
+      { src: "/projects/gallery/setu/08.webp", alt: "SETU logo — Explore Bihar, Empower Local.", width: 1254, height: 1254 },
+    ],
     evidence: {
       summary:
-        "Selected as a finalist for the Tejas India 2026 Offline Finale in the Bihar Tourism track at Government Engineering College, Jamui.",
+        "Built with Team 4 LOOPS for TEJAS India Hackathon 2026 (Bihar Tourism track); reached the final 30 of 750+ teams and the offline finale.",
       sources: [
-        { label: "Tejas India Hackathon", url: "https://tejasindia.org" },
-        { label: "GitHub Profile", url: githubUser },
+        { label: "Project repository", url: setu },
+        { label: "LinkedIn post", url: linkedInActivity },
       ],
-      checked: "2026-11-09",
+      checked: "2026-12-06",
     },
     caseStudy: {
       problem:
         "Local vendors in growing tourist states struggle to reach wider audiences digitally, while tourists lack unified booking platforms for hyper-local experiences.",
       solution:
-        "A dual-sided marketplace offering localized discovery, secure payments, and AI-generated travel itineraries powered by Gemini.",
+        "A unified tourism ecosystem — Explore Bihar, Experience its culture, Empower local communities — tackling discovery, trust, and language barriers in one platform.",
       features: [
-        "Localized vendor discovery and experience bookings.",
-        "AI-generated personalized travel itineraries powered by Gemini.",
-        "Integrated secure payment handling via Razorpay.",
-        "Vendor dashboard for inventory, schedules, and analytics.",
-        "Selected for the Tejas India 2026 Offline Finale (Bihar Tourism track).",
+        "Interactive destination and tourism map.",
+        "AI-powered travel companion for trip planning.",
+        "Cultural festival and events calendar.",
+        "Local vendor, homestay, and experience marketplace with direct messaging.",
+        "Booking and payment workflow with favourites.",
+        "Bilingual experience and separate Tourist, Vendor, and Admin views.",
       ],
       architecture: [
-        "React and TypeScript power the responsive client interface.",
-        "Node.js and Prisma ORM manage database relations and vendor profiles.",
-        "Gemini API integration generates smart context-aware trip itineraries.",
-        "Razorpay payment gateway securely processes vendor bookings.",
+        "React, TypeScript, Vite, and Tailwind CSS on the frontend.",
+        "Node.js, Express.js, and Prisma ORM on the backend.",
+        "JWT-based authentication for tourists, vendors, and admins.",
+        "Google Cloud Platform for cloud services and APIs.",
       ],
       contribution:
-        "Developed the frontend architecture with React/TypeScript, implemented secure payment gateways, and integrated Gemini for the smart itinerary generator.",
+        "Built with Team 4 LOOPS — worked across the React/TypeScript frontend, marketplace flows, and the AI travel companion.",
       challenges:
         "Synchronizing complex state across the vendor dashboard and the tourist-facing app within a 24-hour hackathon window.",
       lessons:
@@ -124,14 +338,87 @@ export const featuredProjects: FeaturedProject[] = [
     },
   },
   {
-    id: "03",
+    id: "06",
+    slug: "karigar",
+    title: "KARIGAR",
+    category: "Artisan Marketplace · “Stories You Can Hold”",
+    description:
+      "An artisan-focused marketplace where makers showcase their craft, process, and story — with an AI Trust Evidence Engine for buyer transparency. Semi-finalist (Top 50 of 1500+ teams) at Build with Bharat 2.0, NIT Delhi.",
+    status: "deployed",
+    statusLabel: "Build with Bharat 2.0 · Semi-Finalist",
+    technologies: [
+      "React",
+      "Vite",
+      "Python",
+      "DINOv2",
+      "YOLO11n",
+      "MediaPipe",
+      "PostgreSQL",
+    ],
+    repository: karigar,
+    demo: "https://karigar-24rr.onrender.com",
+    screenshot: {
+      src: "/projects/karigar.webp",
+      alt: "KARIGAR home page — Indian, handmade. Stories you can hold.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/karigar/01.webp", alt: "KARIGAR home page — Indian, handmade. Stories you can hold.", width: 1400, height: 754 },
+      { src: "/projects/gallery/karigar/02.webp", alt: "KARIGAR Bengali-language home page.", width: 1400, height: 755 },
+      { src: "/projects/gallery/karigar/03.webp", alt: "KARIGAR browse-by-state view — a different story in every state.", width: 1400, height: 757 },
+      { src: "/projects/gallery/karigar/04.webp", alt: "KARIGAR West Bengal collection with Kantha stories and clay reveries.", width: 1400, height: 757 },
+      { src: "/projects/gallery/karigar/05.webp", alt: "KARIGAR product listings for handmade jewellery.", width: 1400, height: 742 },
+      { src: "/projects/gallery/karigar/06.webp", alt: "KARIGAR product page with an AI trust score.", width: 1400, height: 763 },
+      { src: "/projects/gallery/karigar/07.webp", alt: "KARIGAR Media Authenticity Check in the seller dashboard.", width: 1400, height: 756 },
+      { src: "/projects/gallery/karigar/08.webp", alt: "KARIGAR AI Evidence Analysis report.", width: 1400, height: 757 },
+      { src: "/projects/gallery/karigar/09.webp", alt: "KARIGAR sign-in page — bridging artisans to the world.", width: 1400, height: 756 },
+      { src: "/projects/gallery/karigar/10.webp", alt: "KARIGAR logo — From Hands to Homes.", width: 1400, height: 755 },
+    ],
+    evidence: {
+      summary:
+        "Built with Team 4 LOOPS for Build with Bharat 2.0 (CodeVerse) at NIT Delhi; semi-finalists in the top 50 of 1500+ teams. Live deployment linked from the LinkedIn post.",
+      sources: [
+        { label: "Project repository", url: karigar },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-06",
+    },
+    caseStudy: {
+      problem:
+        "When we buy something handmade online, we rarely know anything about the person or process behind it — and buyers have little evidence to judge what they're purchasing.",
+      solution:
+        "A complete buyer–seller marketplace where artisans show their products, craft, and process, backed by a Trust Evidence Engine that evaluates supporting product and process evidence.",
+      features: [
+        "Trust Evidence Engine using DINOv2, YOLO11n, MediaPipe, and video analysis.",
+        "Voice-assisted product onboarding for artisans.",
+        "Process-video evidence and media verification.",
+        "Seller inventory and order management with buyer reviews.",
+        "Multilingual accessibility and an escrow-oriented transaction flow.",
+      ],
+      architecture: [
+        "React + Vite frontend for buyers and sellers.",
+        "Python AI services for computer-vision evidence checks.",
+        "PostgreSQL for persistent accounts, listings, and orders.",
+        "Deployed on Render with Hugging Face model hosting.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS — product design, full-stack features, and the AI evidence pipeline.",
+      challenges:
+        "Using AI to add transparency without over-claiming: the engine gives buyers evidence, it doesn't “guarantee authenticity”.",
+      lessons:
+        "A technically strong solution is only one part of a product — users, distribution, and a sustainable model matter just as much.",
+    },
+  },
+  {
+    id: "07",
     slug: "meghdrishti",
     title: "Meghdrishti",
     category: "Satellite Cloud-Removal System",
     description:
-      "A generative AI system that reconstructs cloud-obscured satellite imagery using computer vision and deep learning. Built for the ISRO Bharatiya Antariksh Hackathon 2026.",
+      "A generative AI system that reconstructs cloud-obscured LISS-IV satellite imagery using computer vision and deep learning. Pre-finalist at ISRO Bharatiya Antariksh Hackathon 2026.",
     status: "prototype",
-    statusLabel: "ISRO BAH 2026 · Team TRINOVA",
+    statusLabel: "ISRO BAH 2026 · Pre-Finalist",
     technologies: [
       "Python",
       "PyTorch",
@@ -139,15 +426,22 @@ export const featuredProjects: FeaturedProject[] = [
       "FastAPI",
       "Docker",
     ],
-    repository: githubUser,
+    repository: meghdrishti,
+    demo: "https://meghdrishti.vercel.app",
+    screenshot: {
+      src: "/projects/meghdrishti.webp",
+      alt: "Bharatiya Antariksh Hackathon 2026 certificate of participation for Ayan Kumar Mondal.",
+      width: 1200,
+      height: 675,
+    },
     evidence: {
       summary:
-        "Developed with Team TRINOVA for the ISRO Bharatiya Antariksh Hackathon 2026, focused on satellite observation restoration.",
+        "Built for the ISRO Bharatiya Antariksh Hackathon 2026 (reached the pre-final round), focused on satellite observation restoration.",
       sources: [
+        { label: "Project README", url: `${meghdrishti}/blob/main/README.md` },
         { label: "ISRO Hackathon", url: "https://hack2skill.com" },
-        { label: "GitHub Profile", url: githubUser },
       ],
-      checked: "2026-11-09",
+      checked: "2026-12-06",
     },
     caseStudy: {
       problem:
@@ -176,7 +470,62 @@ export const featuredProjects: FeaturedProject[] = [
     },
   },
   {
-    id: "04",
+    id: "08",
+    slug: "matchvision",
+    title: "MatchVision",
+    category: "Football Match Analytics",
+    description:
+      "A computer-vision system that turns ordinary football footage into player tracking, possession, heatmaps, passing, and coach-ready tactical reports. Built in the CodeVoyage finals — Top 35 of 850+ teams.",
+    status: "prototype",
+    statusLabel: "CodeVoyage · Top 35 / 850+",
+    technologies: ["Python", "Computer Vision", "Object Tracking", "Sports Analytics"],
+    repository: matchvision,
+    screenshot: {
+      src: "/projects/matchvision.webp",
+      alt: "Team 4 LOOPS at the CodeVoyage 2026 finals.",
+      width: 1200,
+      height: 675,
+    },
+    gallery: [
+      { src: "/projects/gallery/matchvision/01.webp", alt: "Team 4 LOOPS at the CodeVoyage 2026 finals.", width: 1400, height: 1050 },
+      { src: "/projects/gallery/matchvision/02.webp", alt: "The 8-hour CodeVoyage finals countdown.", width: 1280, height: 960 },
+      { src: "/projects/gallery/matchvision/03.webp", alt: "CodeVoyage finals list showing Team 4 LOOPS among 35 finalist teams.", width: 1105, height: 417 },
+    ],
+    evidence: {
+      summary:
+        "Built by Team 4 LOOPS for problem statement SP-05 in the 8-hour CodeVoyage 2026 finals (Top 35 of 850+ teams). Features checked against the README.",
+      sources: [
+        { label: "Project repository", url: matchvision },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-06",
+    },
+    caseStudy: {
+      problem:
+        "Most amateur and school teams have match video but no analyst — turning footage into useful tactical insight is slow and manual.",
+      solution:
+        "A pipeline that detects and tracks players and the ball, classifies teams, and converts movement into structured, explainable analytics for coaches.",
+      features: [
+        "Player and ball tracking with team classification.",
+        "Ball possession, heatmaps, and passing analysis.",
+        "Tactical shape observations and highlights.",
+        "Coach-friendly reports from ordinary match footage.",
+      ],
+      architecture: [
+        "Computer-vision detection and multi-object tracking pipeline.",
+        "Football-specific analytics layer for events and metrics.",
+        "Web interface for uploading matches and viewing reports.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS during the 8-hour CodeVoyage finals.",
+      challenges:
+        "Making tracking reliable on ordinary footage and fitting a full pipeline into an 8-hour final.",
+      lessons:
+        "Adapting fast, deciding under pressure, and presenting clearly matter as much as features.",
+    },
+  },
+  {
+    id: "09",
     slug: "enterprise-ai-interviewer",
     title: "Enterprise AI Interviewer",
     category: "Adaptive AI Screening",
@@ -191,13 +540,13 @@ export const featuredProjects: FeaturedProject[] = [
       "Groq",
       "Docker",
     ],
-    repository: githubUser,
+    repository: interviewer,
     evidence: {
       summary:
         "Co-built during the 48-hour VICODATHON hackathon with Team Vector, demonstrating low-latency conversational evaluation.",
       sources: [
         { label: "VICODATHON 2026", url: "https://vicodathon.dev" },
-        { label: "GitHub Profile", url: githubUser },
+        { label: "Project repository", url: interviewer },
       ],
       checked: "2026-11-09",
     },

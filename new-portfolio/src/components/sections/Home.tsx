@@ -17,7 +17,7 @@ export function Home() {
           <div className="paper-introduction">
             <p className="eyebrow">
               <span className="status-dot live-pulse" />
-              <span>• Independent Freelancer & Student Engineer</span>
+              <span>• 4× Hackathon Winner · AI & ML Student Engineer</span>
             </p>
             <h1 id="hero-heading">
               Hi, I’m Ayan.

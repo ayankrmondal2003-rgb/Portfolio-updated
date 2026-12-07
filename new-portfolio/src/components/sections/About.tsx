@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Download } from "lucide-react";
 import { portfolio } from "../../data/portfolio";
 import { SectionHeading } from "../ui/SectionHeading";
 
@@ -61,6 +61,59 @@ export function About() {
           </dl>
         </div>
       </div>
+      {portfolio.profile.resume.url && (
+        <div className="team-showcase cv-showcase" aria-labelledby="cv-title">
+          <div className="cv-showcase-head">
+            <div>
+              <p className="eyebrow">RESUME / CV</p>
+              <h3 id="cv-title">My CV at a glance</h3>
+              <p className="muted">
+                Two pages covering my skills, projects, hackathon results, education and certifications.
+              </p>
+            </div>
+            <div className="cv-actions">
+              <a className="cv-button" href={portfolio.profile.resume.url} target="_blank" rel="noreferrer">
+                Open PDF <ArrowUpRight size={16} aria-hidden="true" />
+              </a>
+              <a
+                className="cv-button cv-button-secondary"
+                href={portfolio.profile.resume.url}
+                download="Ayan-Kumar-Mondal-CV.pdf"
+              >
+                Download <Download size={16} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+          <ul className="cv-pages">
+            {[1, 2].map((page) => (
+              <li key={page}>
+                <a
+                  href={`${portfolio.profile.resume.url}#page=${page}`}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Open CV page ${page} of 2 (PDF)`}
+                >
+                  <img
+                    src={`/cv/page-${page}-600.webp`}
+                    srcSet={`/cv/page-${page}-600.webp 600w, /cv/page-${page}.webp 1200w`}
+                    sizes="(max-width: 700px) 92vw, 520px"
+                    width={600}
+                    height={849}
+                    alt={
+                      page === 1
+                        ? "CV page 1: profile summary, technical skills and projects (Maitri, AeroAtlas, Type.e, FUNBOARD, MatchVision)."
+                        : "CV page 2: more projects, hackathons and achievements, education and certifications."
+                    }
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className="mono muted">PAGE {page} / 2</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <div className="team-showcase" aria-labelledby="team-title">
         <div>
           <p className="eyebrow">COLLABORATION</p>
