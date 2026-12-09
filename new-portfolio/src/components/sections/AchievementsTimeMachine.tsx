@@ -24,7 +24,7 @@ const MILESTONES: Milestone[] = [
     year: "2026",
     month: "NOVEMBER",
     dateRange: "OCT – DEC 2026 · 4× WINNER",
-    calendarHighlightDays: [14, 15, 16, 28, 29],
+    calendarHighlightDays: [14, 15, 16, 28, 29, 30],
     calendarProjectBadge: "Maitri, AeroAtlas, FUNBOARD & Type.e",
     startDayOffset: 6,
     totalDays: 30,
@@ -32,7 +32,7 @@ const MILESTONES: Milestone[] = [
     organization: "NASA Space Apps • MLH Hacktoberfest • Jadavpur University",
     location: "Haldia & Kolkata, West Bengal",
     points: [
-      "Bug Busters: Code Kolkata 2026 (Jadavpur University): Winners of the 3-hour build challenge with Maitri, an Android community-safety app.",
+      "Bug Busters: Code Kolkata 2026 (Jadavpur University, 30 Nov): Reached the final, then won the 3-hour build challenge with Maitri, an Android community-safety app.",
       "NASA Space Apps Challenge 2026 — Haldia: Winners with AeroAtlas, a Mars exploration & EVA planning simulator (36 hours).",
       "Hack4Haldia '26 (MLH × Voyage): First win, with FUNBOARD — plus the “Base to Scaled Project using AI Tools” award.",
       "Hack Day Haldia × GRID Community (MLH Hacktoberfest): Special Mention for Type.e.",
@@ -120,6 +120,7 @@ const MILESTONES: Milestone[] = [
       "Undergraduate engineering in Artificial Intelligence and Machine Learning.",
       "Rigorous foundations in Data Structures, Neural Networks, Computer Vision, and Operating Systems.",
       "Core member of Team 4 LOOPS — building and competing together since year one.",
+      "NPTEL certifications: Introduction to Programming in C (IIT Kanpur, Elite), Problem Solving through Programming in C (IIT Kharagpur) and The Joy of Computing using Python (Elite).",
     ],
   },
 ];
