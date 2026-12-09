@@ -33,13 +33,13 @@ const DOORS_DATA: DisciplineDoor[] = [
     doorTrim: "#141f2e",
     doorWallShadow: "rgba(34, 51, 74, 0.4)",
     plaqueText: "WEB DEVELOPER",
-    subtitle: "END TO END: FROM SKETCH TO LIVE SITE",
+    subtitle: "FULL-STACK WEB APPS, FROM IDEA TO LIVE SITE",
     checklist: [
-      "Discovery & planning",
-      "UX & visual design",
-      "Front-end & back-end development",
-      "Technical SEO & performance",
-      "Analytics, launch & ongoing support",
+      "2 hackathon wins: AeroAtlas (NASA Space Apps Haldia) & FUNBOARD (Hack4Haldia '26)",
+      "Special Mention for Type.e at Hack Day Haldia × GRID",
+      "SETU reached the final 30 of 750+ teams at TEJAS India 2026",
+      "React, TypeScript, Node.js, Express & Three.js",
+      "Real-time features with WebSockets, deployed on Vercel, Render & Google Cloud",
     ],
     projects: [
       {
@@ -63,7 +63,7 @@ const DOORS_DATA: DisciplineDoor[] = [
       },
       {
         title: "Type.e — Arcade Typing Speed Trainer",
-        category: "FULL-STACK WEB APPLICATION",
+        category: "FULL-STACK WEB APP • 🏅 SPECIAL MENTION, HACK DAY HALDIA",
         description:
           "High-performance practice platform featuring speed and accuracy calculation, session analytics, custom test modes, and real-time multiplayer synchronization.",
         tags: ["JavaScript", "HTML5", "CSS3", "Node.js", "WebSockets", "Chart.js"],
@@ -94,31 +94,22 @@ const DOORS_DATA: DisciplineDoor[] = [
     ],
   },
   {
-    id: "app-dev",
-    discipline: "App Development",
+    id: "ai-ml",
+    discipline: "AI / ML",
     colorTheme: "violet",
     doorColor: "#3d2d4c",
     doorTrim: "#251b2e",
     doorWallShadow: "rgba(61, 45, 76, 0.4)",
-    plaqueText: "APP DEVELOPER",
-    subtitle: "NATIVE ANDROID APPS, AI SYSTEMS & BACKENDS",
+    plaqueText: "AI / ML ENGINEER",
+    subtitle: "COMPUTER VISION, GENERATIVE MODELS & LLM SYSTEMS",
     checklist: [
-      "AI model architecture & pipelines",
-      "Low-latency REST / inference APIs",
-      "Dynamic prompt engineering & evaluation",
-      "Containerization & Docker deployment",
-      "Analytics, monitoring & performance",
+      "GAN + Swin Transformer cloud removal for satellite images (ISRO BAH 2026)",
+      "Player tracking & tactical analytics from match footage (CodeVoyage top 35)",
+      "Adaptive LLM interviewer with scored assessments, built in 48 hours",
+      "PyTorch, Gemini & Groq, served through FastAPI",
+      "Docker packaging from model to deployable API",
     ],
     projects: [
-      {
-        title: "Maitri — Safety, Together",
-        category: "NATIVE ANDROID • 🏆 BUG BUSTERS, JADAVPUR UNIVERSITY — WINNER",
-        description:
-          "Community-powered personal-safety app with a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and Safety-PIN incident closure. Designed in Figma, built by Team 4 LOOPS.",
-        tags: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
-        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
-        image: "/projects/maitri.webp",
-      },
       {
         title: "Enterprise AI Interviewer",
         category: "ADAPTIVE AI SCREENING • 48H BUILD",
@@ -150,6 +141,34 @@ const DOORS_DATA: DisciplineDoor[] = [
     ],
   },
   {
+    id: "app-dev",
+    discipline: "App Development",
+    colorTheme: "terracotta",
+    doorColor: "#a34827",
+    doorTrim: "#612712",
+    doorWallShadow: "rgba(163, 72, 39, 0.4)",
+    plaqueText: "APP DEVELOPER",
+    subtitle: "NATIVE ANDROID, FROM FIGMA TO A WINNING APP",
+    checklist: [
+      "Won Bug Busters at Jadavpur University with Maitri",
+      "Native Android in Kotlin",
+      "FastAPI & Firebase backends",
+      "Real-time location: a moving 1 km responder radius",
+      "Designed in Figma before development",
+    ],
+    projects: [
+      {
+        title: "Maitri — Safety, Together",
+        category: "NATIVE ANDROID • 🏆 BUG BUSTERS, JADAVPUR UNIVERSITY — WINNER",
+        description:
+          "Community-powered personal-safety app with a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and Safety-PIN incident closure. Designed in Figma, built by Team 4 LOOPS.",
+        tags: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
+        image: "/projects/maitri.webp",
+      },
+    ],
+  },
+  {
     id: "ui-ux",
     discipline: "UI/UX Design",
     colorTheme: "sage",
@@ -157,13 +176,13 @@ const DOORS_DATA: DisciplineDoor[] = [
     doorTrim: "#253328",
     doorWallShadow: "rgba(62, 79, 66, 0.4)",
     plaqueText: "UI/UX DESIGNER",
-    subtitle: "SYSTEMATIC & HUMAN-CENTERED EXPERIENCES",
+    subtitle: "INTERFACES DESIGNED AROUND REAL USERS",
     checklist: [
-      "User research & mental models",
-      "Wireframing & design systems in Figma",
-      "Interactive micro-interactions & prototyping",
-      "Design token parity & accessibility audit",
-      "Usability testing & developer handoff",
+      "Figma screens & prototypes before development",
+      "Separate Tourist, Vendor & Admin journeys in SETU",
+      "Bilingual, accessible marketplace interfaces",
+      "A deliberate three-second SOS hold in Maitri",
+      "Figma designs carried through to a prize-winning Android app",
     ],
     projects: [
       {
@@ -175,6 +194,15 @@ const DOORS_DATA: DisciplineDoor[] = [
         demoUrl: "https://setu-k66w.onrender.com",
         image: "/projects/setu.webp",
         repoUrl: "https://github.com/ayankrmondal2003-rgb/SETU",
+      },
+      {
+        title: "Maitri — Designing for an Emergency",
+        category: "MOBILE UX • FIGMA TO ANDROID • 🏆 BUG BUSTERS WINNER",
+        description:
+          "Designed in Figma first: a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and a Safety-PIN to close an incident — then built natively for Android.",
+        tags: ["Figma", "Mobile UX", "Prototyping", "Android"],
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
+        image: "/projects/maitri.webp",
       },
       {
         title: "CartGuard — Smart Checkout Assistant",
@@ -222,6 +250,25 @@ const DOORS_DATA: DisciplineDoor[] = [
     ],
   },
 ];
+
+/**
+ * Only cards with a real screenshot are shown, and a door with no such card is hidden.
+ * To bring back CartGuard or the Graphic Design door, add an `image` to its cards.
+ */
+const VISIBLE_DOORS: DisciplineDoor[] = DOORS_DATA.map((door) => ({
+  ...door,
+  projects: door.projects.filter((project) => Boolean(project.image)),
+})).filter((door) => door.projects.length > 0);
+
+function doorSummary(door: DisciplineDoor): string {
+  const count = door.projects.length;
+  const wins = door.projects.filter((p) => p.category.includes("🏆")).length;
+  const mentions = door.projects.filter((p) => p.category.includes("🏅")).length;
+  const parts = [`${count} ${count === 1 ? "project" : "projects"}`];
+  if (wins) parts.push(`${wins} ${wins === 1 ? "win" : "wins"}`);
+  if (mentions) parts.push(`${mentions} ${mentions === 1 ? "mention" : "mentions"}`);
+  return parts.join(" · ");
+}
 
 export function DoorsSection() {
   // Only open when mouse cursor is on the door (null on page load)
@@ -385,13 +432,13 @@ export function DoorsSection() {
         >
           {/* Section Heading */}
           <div className="doors-header">
-            <span className="mono doors-eyebrow">ONE DOOR PER DISCIPLINE • DISCOVERY</span>
-            <h2 id="doors-heading" className="doors-title">Magic happens behind the doors</h2>
+            <span className="mono doors-eyebrow">SELECTED WORK • BY DISCIPLINE</span>
+            <h2 id="doors-heading" className="doors-title">Explore my work by discipline</h2>
           </div>
 
           {/* DISCIPLINE PILLS SELECTOR TABS (4s-7s in video) */}
           <div className="doors-nav-pills" role="tablist" aria-label="Discipline doors">
-            {DOORS_DATA.map((door, idx) => {
+            {VISIBLE_DOORS.map((door, idx) => {
               const isPillActive = hoveredDoorIndex === idx;
               return (
                 <button
@@ -419,17 +466,16 @@ export function DoorsSection() {
               if (animPhase === "idle") setHoveredDoorIndex(null);
             }}
             role="region"
-            aria-label="Hallway of 4 discipline doors"
+            aria-label={`Hallway of ${VISIBLE_DOORS.length} discipline doors`}
           >
-            {DOORS_DATA.map((door, idx) => {
+            {VISIBLE_DOORS.map((door, idx) => {
               const isSelected = hoveredDoorIndex === idx;
               const isInactive = hasActiveDoor && !isSelected;
               const isEnteringThis = openedDoor?.id === door.id;
               const isWideOpenThis = isEnteringThis && isDoorWideOpen;
               const isClosingThis = isEnteringThis && isUnzoomingStage;
 
-              // For door 2 (UI/UX) and door 3 (Graphic Design), place checklist on left
-              // For door 0 (Web Dev) and door 1 (App Dev), place checklist on right
+              // The right-hand doors show their checklist on the left, so it stays on screen
               const checklistOnLeft = idx >= 2;
 
               return (
@@ -459,7 +505,7 @@ export function DoorsSection() {
                     }}
                     role="button"
                     tabIndex={0}
-                    aria-label={`${door.discipline} door (${door.plaqueText}). ${
+                    aria-label={`${door.discipline} door, ${doorSummary(door)}. ${
                       isSelected ? "Click to enter." : "Click to explore."
                     }`}
                     onKeyDown={(e) => {
@@ -540,6 +586,7 @@ export function DoorsSection() {
 
                     {/* Door Name Label underneath */}
                     <span className="door-under-label mono">{door.discipline}</span>
+                    <span className="door-under-meta mono">{doorSummary(door)}</span>
                   </div>
 
                   {/* Active Capability Checklist (floats beside the active door) */}
@@ -616,7 +663,7 @@ function DoorProjectRoom({
           <ArrowLeft size={16} />
           <span>Back to the doors</span>
         </button>
-        <span className="room-discipline-indicator mono">{door.discipline}</span>
+        <span className="room-discipline-indicator mono">{doorSummary(door)}</span>
       </div>
 
       <div className="room-header">

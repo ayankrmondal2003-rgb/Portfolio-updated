@@ -312,3 +312,51 @@ html.light .button--primary:not(.paper-hero .button--primary):hover { background
   .site-header .navigation.is-open ul { width: 100%; align-items: stretch; }
   .site-header .navigation.is-open .nav-right-cluster { margin-left: 0; margin-right: 0; }
 }
+
+/* ---------- Doors: project count under each door ---------- */
+.door-under-meta {
+  margin-top: -10px;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: #a7a59d;
+}
+html.light .door-under-meta { color: #5d5a52; }
+
+/* Keep the room's project count clear of the hanging theme rope */
+.room-nav-bar { padding-right: 72px; }
+@media (max-width: 960px) { .room-nav-bar { padding-right: 112px; } }
+
+/* ---------- Doors on phones: a 2 x 2 grid instead of a clipped sideways row ---------- */
+@media (max-width: 699px) {
+  .doors-corridor-track {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-flow: row dense;
+    justify-items: center;
+    align-items: start;
+    gap: 28px 12px !important;
+    overflow: visible !important;
+    scroll-snap-type: none !important;
+    padding: 16px 16px 32px !important;
+  }
+  .doors-corridor-track .door-station { width: 100%; }
+  .doors-corridor-track .door-station.is-selected { display: contents !important; }
+  .doors-corridor-track .door-station.is-selected .door-inline-checklist {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: none;
+    margin-top: 0;
+  }
+  .doors-corridor-track .door-unit-wrapper { width: 100%; }
+  .doors-corridor-track .architectural-door {
+    width: 148px;
+    max-width: 100%;
+    height: 262px;
+  }
+  .doors-corridor-track .door-brass-plaque {
+    width: calc(100% - 14px);
+    max-width: 136px;
+  }
+  .doors-corridor-track .door-under-label,
+  .doors-corridor-track .door-under-meta { text-align: center; }
+}
