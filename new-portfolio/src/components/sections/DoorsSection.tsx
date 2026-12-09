@@ -1,5 +1,6 @@
 import { useState, useRef, useEffect } from "react";
 import { Check, ArrowLeft, ArrowUpRight, Github, Layers } from "lucide-react";
+import { isSleepyDemo } from "../../lib/demoHosting";
 import { playDoorOpen, playDoorClose } from "../../lib/soundEffects";
 
 interface DisciplineDoor {
@@ -122,9 +123,10 @@ const DOORS_DATA: DisciplineDoor[] = [
         title: "Enterprise AI Interviewer",
         category: "ADAPTIVE AI SCREENING • 48H BUILD",
         description:
-          "Adaptive, AI-driven technical interviewer co-built during VICODATHON with Team Vector that dynamically evaluates candidates with real-time follow-up questioning.",
+          "Adaptive AI technical interviewer co-built during VICODATHON with Team Vector: it picks topics from a candidate's cohort record, probes with follow-ups, and produces a scored assessment card you can export as PDF.",
         tags: ["Python", "FastAPI", "Gemini", "Groq", "Docker"],
         repoUrl: "https://github.com/ayankrmondal2003-rgb/Vibecodethon",
+        image: "/projects/enterprise-ai-interviewer.webp",
       },
       {
         title: "Meghdrishti — Satellite Cloud-Removal System",
@@ -653,6 +655,9 @@ function DoorProjectRoom({
                     <span>Visit live site</span>
                     <ArrowUpRight size={16} />
                   </a>
+                )}
+                {isSleepyDemo(proj.demoUrl) && (
+                  <span className="demo-wake-note mono">May take 30–60s to wake (free hosting)</span>
                 )}
                 {proj.repoUrl && (
                   <a

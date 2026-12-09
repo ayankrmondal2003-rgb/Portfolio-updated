@@ -199,17 +199,19 @@ export function ProjectCaseStudy() {
             <section id="study-contribution" tabIndex={-1}>
               <h3>06 / My contribution</h3>
               <p>{project.caseStudy.contribution}</p>
-              <p className="editable-todo">
-                {project.caseStudy.contributionTodo}
-              </p>
+              {project.caseStudy.contributionTodo && (
+                <p className="editable-todo">
+                  {project.caseStudy.contributionTodo}
+                </p>
+              )}
             </section>
             <section id="study-challenges" tabIndex={-1}>
               <h3>07 / Challenges</h3>
-              <p className="editable-todo">{project.caseStudy.challenges}</p>
+              <p>{project.caseStudy.challenges}</p>
             </section>
             <section id="study-lessons" tabIndex={-1}>
               <h3>08 / Lessons learned</h3>
-              <p className="editable-todo">{project.caseStudy.lessons}</p>
+              <p>{project.caseStudy.lessons}</p>
             </section>
           </div>
           {project.gallery && project.gallery.length > 0 && (

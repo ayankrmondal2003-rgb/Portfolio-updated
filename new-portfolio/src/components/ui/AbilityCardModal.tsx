@@ -95,14 +95,14 @@ export function AbilityCardModal({ isOpen, onClose }: AbilityCardModalProps) {
             </div>
             <div className="stat-status-badge">
               <CheckCircle2 size={14} className="text-emerald-500" />
-              <span>Remote-First • Open to Worldwide Collaboration</span>
+              <span>Open to AI/ML & SWE Internships • Remote-First</span>
             </div>
           </div>
         </div>
 
         <div className="ability-card-footer">
           <a href="#contact" className="ability-cta-btn" onClick={onClose}>
-            Start a project together →
+            Get in touch →
           </a>
         </div>
       </div>

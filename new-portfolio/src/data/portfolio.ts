@@ -256,6 +256,15 @@ export const portfolio: Portfolio = {
       image: "/certificates/vicodathon.jpg",
     },
   ],
+  now: {
+    updated: "December 2026",
+    items: [
+      { label: "STUDYING", value: "Second year, B.Tech CSE (AI & ML) at Haldia Institute of Technology" },
+      { label: "LATEST WIN", value: "Bug Busters: Code Kolkata 2026 at Jadavpur University, with Maitri (30 Nov 2026)" },
+      { label: "RECENTLY COMPLETED", value: "NPTEL Introduction to Programming in C (IIT Kanpur, Elite) and Problem Solving through Programming in C (IIT Kharagpur)" },
+      { label: "LOOKING FOR", value: "An AI/ML or software engineering internship" },
+    ],
+  },
   team: {
     name: "4 LOOPS",
     details:

@@ -2,6 +2,7 @@ import { ArrowRight, ArrowUpRight, Github } from "lucide-react";
 import type { FeaturedProject } from "../../types/portfolio";
 import { TechnologyBadge } from "./TechnologyBadge";
 import { ProjectImage } from "./ProjectImage";
+import { isSleepyDemo, SLEEPY_DEMO_NOTE } from "../../lib/demoHosting";
 
 export function FeaturedProjectCard({ project }: { project: FeaturedProject }) {
   return (
@@ -107,6 +108,9 @@ export function FeaturedProjectCard({ project }: { project: FeaturedProject }) {
             )}
           </div>
         </div>
+        {isSleepyDemo(project.demo) && (
+          <p className="demo-wake-note mono">{SLEEPY_DEMO_NOTE}</p>
+        )}
       </div>
     </article>
   );

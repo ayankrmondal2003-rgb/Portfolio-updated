@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowUpRight, Copy, Mail } from "lucide-react";
 import { portfolio } from "../../data/portfolio";
 import { Button, ButtonLink } from "../ui/Button";
+import { ContactForm } from "../ui/ContactForm";
 
 export function Contact() {
   const [feedback, setFeedback] = useState("");
@@ -23,23 +24,24 @@ export function Contact() {
       <div className="contact-card-content">
         <span className="mono contact-status-badge">
           <span className="status-dot live-pulse" />
-          AVAILABLE FOR NEW WORK
+          OPEN TO INTERNSHIPS & PROJECTS
         </span>
 
         <h2 className="contact-headline">
-          Got a project?<br />
-          <span>Let’s build it together.</span>
+          Hiring an intern?<br />
+          <span>Or have a project? Let’s talk.</span>
         </h2>
 
         <p className="contact-lead">
-          I’m taking on new freelance work: websites, apps, interfaces, and intelligent software.
-          Tell me what you’re building and I’ll get back to you within a day.
+          I’m looking for an AI/ML or software engineering internship, and I’m also open to
+          freelance projects: websites, apps, and intelligent software. Tell me about the role or
+          what you’re building and I’ll get back to you within a day.
         </p>
 
         <div className="contact-actions-row">
-          <ButtonLink href={composeUrl} aria-label="Start a project via email">
+          <ButtonLink href={composeUrl} aria-label="Get in touch via email">
             <Mail size={17} aria-hidden="true" />
-            Start a project →
+            Get in touch →
           </ButtonLink>
 
           <Button variant="secondary" onClick={copyEmail} aria-label="Copy email address">
@@ -51,6 +53,8 @@ export function Contact() {
             {email}
           </a>
         </div>
+
+        <ContactForm email={email} />
 
         {feedback && (
           <p className="copy-feedback mono" role="status" aria-live="polite">

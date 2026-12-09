@@ -17,6 +17,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "01",
     slug: "aeroatlas",
+    areas: ["web", "award"],
     title: "AeroAtlas",
     category: "Mars Exploration & EVA Planner",
     description:
@@ -79,6 +80,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "02",
     slug: "maitri",
+    areas: ["android", "award"],
     title: "Maitri",
     category: "Android Community Safety App",
     description:
@@ -136,6 +138,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "03",
     slug: "funboard",
+    areas: ["web", "award"],
     title: "FUNBOARD",
     category: "Live Whiteboard & AI Ideation Studio",
     description:
@@ -196,6 +199,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "04",
     slug: "type-e",
+    areas: ["web", "award"],
     title: "Type.e",
     category: "Typing Speed Trainer",
     description:
@@ -267,6 +271,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "05",
     slug: "setu",
+    areas: ["web", "ai-ml"],
     title: "SETU",
     category: "Bihar Tourism Marketplace",
     description:
@@ -340,6 +345,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "06",
     slug: "karigar",
+    areas: ["web", "ai-ml"],
     title: "KARIGAR",
     category: "Artisan Marketplace · “Stories You Can Hold”",
     description:
@@ -413,6 +419,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "07",
     slug: "meghdrishti",
+    areas: ["ai-ml"],
     title: "Meghdrishti",
     category: "Satellite Cloud-Removal System",
     description:
@@ -472,6 +479,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "08",
     slug: "matchvision",
+    areas: ["ai-ml"],
     title: "MatchVision",
     category: "Football Match Analytics",
     description:
@@ -527,6 +535,7 @@ export const featuredProjects: FeaturedProject[] = [
   {
     id: "09",
     slug: "enterprise-ai-interviewer",
+    areas: ["ai-ml"],
     title: "Enterprise AI Interviewer",
     category: "Adaptive AI Screening",
     description:
@@ -541,6 +550,22 @@ export const featuredProjects: FeaturedProject[] = [
       "Docker",
     ],
     repository: interviewer,
+    screenshot: {
+      src: "/projects/enterprise-ai-interviewer.webp",
+      srcSet: "/projects/enterprise-ai-interviewer-640.webp 640w, /projects/enterprise-ai-interviewer-800.webp 800w, /projects/enterprise-ai-interviewer.webp 1200w",
+      alt: "Enterprise AI Interviewer home screen: Adaptive Technical Interview Platform with the 31-day cohort curriculum.",
+      width: 1200,
+      height: 662,
+    },
+    gallery: [
+      { src: "/projects/gallery/interviewer/01.webp", alt: "Home screen: profile-grounded topic queue, adaptive cross-questioning and multi-factor evaluation card (dark theme).", width: 1400, height: 773 },
+      { src: "/projects/gallery/interviewer/05.webp", alt: "Candidate picker listing synthetic cohort profiles with passed, skipped and struggled mission counts (light theme).", width: 1400, height: 765 },
+      { src: "/projects/gallery/interviewer/02.webp", alt: "Candidate detail panel with passed, skipped and struggled missions from the 31-day cohort.", width: 1400, height: 759 },
+      { src: "/projects/gallery/interviewer/06.webp", alt: "Interview session opening: the AI interviewer greets the candidate and checks they are ready.", width: 1400, height: 761 },
+      { src: "/projects/gallery/interviewer/03.webp", alt: "Interview chat where the interviewer simplifies a question on request and asks a follow-up.", width: 1400, height: 757 },
+      { src: "/projects/gallery/interviewer/04.webp", alt: "Assessment card with an overall rating of 51 and scores for accuracy, depth, clarity and progress consistency.", width: 1400, height: 767 },
+      { src: "/projects/gallery/interviewer/07.webp", alt: "Light-theme assessment card with strengths, knowledge gaps, next steps and a Download Assessment Card (PDF) button.", width: 973, height: 986 },
+    ],
     evidence: {
       summary:
         "Co-built during the 48-hour VICODATHON hackathon with Team Vector, demonstrating low-latency conversational evaluation.",
@@ -556,6 +581,9 @@ export const featuredProjects: FeaturedProject[] = [
       solution:
         "A dynamic evaluation pipeline powered by large language models that generate context-aware questions and follow-ups based on the candidate's specific background.",
       features: [
+        "Profile-grounded topic queue that prioritises a candidate's skipped and struggled missions from a 31-day cohort.",
+        "Adaptive cross-questioning: probes deeper when answers are shallow, and simplifies a question when the candidate asks.",
+        "Multi-factor assessment card — technical accuracy, depth, clarity and progress consistency — exportable as a PDF.",
         "Dynamic, non-linear interview questioning adapting to candidate responses.",
         "Sub-second response streaming via Groq and Gemini low-latency inference.",
         "Objective, structured rubric generation scoring reasoning and depth.",

@@ -14,6 +14,7 @@ import "./styles/particles.css";
 import "./styles/portraits.css";
 import "./styles/redesign.css";
 import "./styles/rishi-doors-theme.css";
+import "./styles/features.css";
 import App from "./App";
 
 ReactDOM.createRoot(document.getElementById("root")!).render(

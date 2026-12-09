@@ -8,8 +8,11 @@ export interface Project {
   demo?: string;
   todo?: Todo;
 }
+export type ProjectArea = "ai-ml" | "web" | "android" | "award";
 export interface FeaturedProject extends Project {
   slug: string;
+  /** Used by the project filters; "award" marks a win or special mention. */
+  areas: ProjectArea[];
   status: "deployed" | "in-progress" | "prototype" | "concept" | "starter";
   statusLabel: string;
   category: string;
@@ -62,6 +65,8 @@ export interface Portfolio {
     pdf?: string;
     todo?: Todo;
   }[];
+  /** Short, dated "what I'm doing now" panel. */
+  now: { updated: string; items: { label: string; value: string }[] };
   team: { name: string; details: Todo | string; members: string[] };
   experience: { title: string; organization: string; description: string }[];
   provenance: { source: string; accessed: string; notes: string[] };

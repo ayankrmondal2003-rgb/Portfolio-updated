@@ -1,0 +1,314 @@
+/* ==========================================================================
+   Added features: project filters, demo wake notes, contact form, live repos,
+   "Now" panel and build stories. Colours are set per theme for AA contrast.
+   ========================================================================== */
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Shared pill button */
+.project-filter,
+.story-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: transparent;
+  color: #e5e7eb;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+.project-filter .mono { font-size: 11px; opacity: 0.85; }
+.project-filter:hover { border-color: #d8c494; }
+.project-filter[aria-pressed="true"] {
+  background: #d8c494;
+  border-color: #d8c494;
+  color: #11140e;
+}
+html.light .project-filter { border-color: rgba(0, 0, 0, 0.2); color: #1f2937; }
+html.light .project-filter:hover { border-color: #3b5030; }
+html.light .project-filter[aria-pressed="true"] { background: #3b5030; border-color: #3b5030; color: #ffffff; }
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0 28px;
+}
+
+/* Demo wake note */
+.demo-wake-note {
+  margin: 12px 0 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #b9bec9;
+}
+html.light .demo-wake-note { color: #4b5563; }
+.proj-actions .demo-wake-note { flex-basis: 100%; margin-top: 4px; color: #b9bec9; }
+
+/* Generic panel used by the new sections */
+.feature-panel {
+  margin-top: 56px;
+  padding: clamp(20px, 4vw, 36px);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #15161f;
+  color: #ededed;
+}
+html.light .feature-panel {
+  background: #ffffff;
+  border-color: rgba(0, 0, 0, 0.1);
+  color: #111111;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+}
+.feature-panel h3 { margin: 8px 0 10px; font-size: clamp(22px, 3vw, 30px); }
+.feature-panel .eyebrow { color: #d8c494; }
+html.light .feature-panel .eyebrow { color: #7d5c1f; }
+.feature-panel .muted, .feature-panel p { color: #c5cad3; }
+html.light .feature-panel .muted, html.light .feature-panel p { color: #374151; }
+
+/* Live GitHub repositories */
+.repo-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 14px;
+}
+.repo-list a {
+  display: grid;
+  gap: 8px;
+  height: 100%;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+html.light .repo-list a { border-color: rgba(0, 0, 0, 0.12); }
+.repo-list a:hover { border-color: #d8c494; transform: translateY(-2px); }
+html.light .repo-list a:hover { border-color: #3b5030; }
+.repo-name { font-weight: 600; font-size: 15px; color: #ffffff; word-break: break-word; }
+html.light .repo-name { color: #111111; }
+.repo-list .repo-desc { font-size: 13px; line-height: 1.6; margin: 0; }
+.repo-meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 11px; color: #b9bec9; }
+html.light .repo-meta { color: #4b5563; }
+
+/* "Now" panel */
+.now-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 18px;
+  margin: 22px 0 0;
+}
+.now-grid div { border-top: 1px solid rgba(255, 255, 255, 0.14); padding-top: 14px; }
+html.light .now-grid div { border-color: rgba(0, 0, 0, 0.1); }
+.now-grid dt { font-size: 11px; letter-spacing: 0.12em; color: #d8c494; }
+html.light .now-grid dt { color: #7d5c1f; }
+.now-grid dd { margin: 8px 0 0; line-height: 1.6; color: #ededed; }
+html.light .now-grid dd { color: #111111; }
+
+/* Build stories */
+.story-list {
+  list-style: none;
+  padding: 0;
+  margin: 22px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 18px;
+}
+.story-card {
+  display: grid;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+html.light .story-card { border-color: rgba(0, 0, 0, 0.12); }
+.story-card h4 { margin: 0; font-size: 18px; color: #ffffff; }
+html.light .story-card h4 { color: #111111; }
+.story-card .story-meta { font-size: 11px; color: #b9bec9; }
+html.light .story-card .story-meta { color: #4b5563; }
+.story-chip { justify-self: start; }
+html.light .story-chip { border-color: rgba(0, 0, 0, 0.2); color: #1f2937; }
+.story-body { display: grid; gap: 12px; }
+.story-body p { margin: 0; line-height: 1.75; }
+
+/* Contact form */
+.contact-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+  max-width: 640px;
+}
+.contact-form-row { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.contact-form label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; color: #ededed; }
+html.light .contact-form label { color: #111111; }
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  font: inherit;
+  font-weight: 400;
+}
+.contact-form select option { color: #111111; }
+.contact-form textarea { min-height: 130px; resize: vertical; }
+html.light .contact-form input,
+html.light .contact-form select,
+html.light .contact-form textarea {
+  border-color: rgba(0, 0, 0, 0.25);
+  background: #ffffff;
+  color: #111111;
+}
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible { outline: 2px solid #d8c494; outline-offset: 2px; }
+html.light .contact-form input:focus-visible,
+html.light .contact-form select:focus-visible,
+html.light .contact-form textarea:focus-visible { outline-color: #3b5030; }
+.contact-form .form-hint { font-size: 12px; color: #b9bec9; margin: 0; }
+html.light .contact-form .form-hint { color: #4b5563; }
+.contact-form .form-status { font-size: 13px; margin: 0; }
+.contact-form .form-status.is-error { color: #fca5a5; }
+html.light .contact-form .form-status.is-error { color: #b91c1c; }
+.contact-form .form-status.is-ok { color: #86efac; }
+html.light .contact-form .form-status.is-ok { color: #166534; }
+.contact-form .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .repo-list a, .project-filter { transition: none; }
+  .repo-list a:hover { transform: none; }
+}
+/* The About section styles all <dt> elements; keep the Now labels readable there. */
+#about .now-grid dt { color: #d8c494; }
+html.light #about .now-grid dt { color: #7d5c1f; }
+html.dark #about .feature-panel .muted,
+html.dark #about .feature-panel p { color: #c5cad3; }
+html.light .github-count-highlight { color: #b23c07 !important; }
+/* Primary buttons on the deeper light-mode gold need white text */
+html.light .button--primary:not(.paper-hero .button--primary) { color: #ffffff !important; }
+html.light .button--primary:not(.paper-hero .button--primary):hover { background: #5e4515; color: #ffffff !important; }
+
+/* ==========================================================================
+   Phone & tablet menu (up to 960px): solid full-height panel
+   (the themes forced the dropdown transparent)
+   ========================================================================== */
+@media (min-width: 701px) and (max-width: 960px) {
+  /* Tablets get the menu button instead of a cramped 12px link bar */
+  .site-header .menu-toggle { display: inline-flex; }
+  .site-header .navigation:not(.is-open) { display: none; }
+  .site-header .navigation.is-open ul {
+    position: static;
+    transform: none;
+    flex-direction: column;
+    gap: 0;
+  }
+}
+@media (max-width: 960px) {
+  .site-header:has(.navigation.is-open) { z-index: 1100; }
+  html .site-header .navigation.is-open,
+  html .site-header.is-dark .navigation.is-open {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: calc(100dvh - 100%);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 8px 20px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 0;
+  }
+  html.dark .site-header .navigation.is-open,
+  html.dark .site-header.is-dark .navigation.is-open { background: #0c0d11 !important; }
+  html.light .site-header .navigation.is-open,
+  html.light .site-header.is-dark .navigation.is-open { background: #f6f5f0 !important; }
+  .navigation.is-open ul a {
+    min-height: 52px;
+    padding: 12px 0;
+    font-size: 20px;
+    border-bottom: 1px solid rgba(127, 127, 127, 0.18);
+  }
+  .navigation.is-open .nav-right-cluster { display: block; }
+  .navigation.is-open .nav-github {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 48px;
+    padding: 0 18px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 15px;
+  }
+  /* Keep the theme rope clear of the menu button, and out of the way while the menu is open */
+  .hanging-rope-container { right: 78px; }
+  body.menu-open .hanging-rope-container { opacity: 0; pointer-events: none; }
+  body.menu-open { overflow: hidden; }
+}
+
+/* Keep the GitHub link clear of the hanging theme rope on laptop widths */
+@media (min-width: 961px) and (max-width: 1400px) {
+  .site-header .nav-right-cluster { margin-right: 64px; }
+}
+
+/* Readable minimum sizes for small labels (were 8–9.5px) */
+.paper-portrait figcaption .mono,
+.paper-hero-footer,
+.paper-hero-footer span,
+.paper-hero-footer a,
+.metric-lbl,
+.github-sync-tag,
+.technology-badge,
+.footer-content .mono {
+  font-size: 11px !important;
+}
+
+/* Comfortable tap targets for small standalone links */
+.footer-content > a,
+.github-footer-learn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* GitHub cards must shrink on very narrow phones */
+.github-showcase-grid > * { min-width: 0; }
+@media (max-width: 960px) {
+  .github-showcase-grid { grid-template-columns: minmax(0, 1fr) !important; }
+}
+/* GitHub stat boxes: let three columns fit on 320px phones */
+.github-metrics-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+.github-metrics-grid .metric-box { min-width: 0; }
+.github-metrics-grid .metric-lbl { overflow-wrap: anywhere; }
+@media (max-width: 380px) {
+  .github-metrics-grid { gap: 8px !important; }
+  .github-metrics-grid .metric-box { padding-left: 8px !important; padding-right: 8px !important; }
+}
+@media (max-width: 960px) {
+  .site-header .navigation.is-open { align-items: stretch; }
+  .site-header .navigation.is-open ul { width: 100%; align-items: stretch; }
+  .site-header .navigation.is-open .nav-right-cluster { margin-left: 0; margin-right: 0; }
+}

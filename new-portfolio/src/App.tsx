@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "./context/ThemeProvider";
 import { Navbar } from "./components/layout/Navbar";
 import { Footer } from "./components/layout/Footer";
@@ -42,6 +43,7 @@ export default function App() {
         </Container>
       </main>
       <Footer />
+      <Analytics />
     </ThemeProvider>
   );
 }

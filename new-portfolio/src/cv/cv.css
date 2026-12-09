@@ -1,0 +1,81 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #eef0f3;
+  color: #111827;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+a { color: #1e3a8a; }
+.cv {
+  max-width: 860px;
+  margin: 24px auto;
+  padding: 40px 48px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.cv-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.cv-toolbar button {
+  min-height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #1e3a8a;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cv-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #1e3a8a;
+}
+.cv-header h1 { margin: 0; font-size: 30px; letter-spacing: 0.01em; color: #0f1f4d; }
+.cv-role { margin: 4px 0 0; color: #374151; }
+.cv-tagline { margin: 2px 0 0; font-weight: 600; color: #1e3a8a; }
+.cv-contact { list-style: none; margin: 0; padding: 0; text-align: right; font-size: 12.5px; color: #374151; }
+section { margin-top: 18px; }
+h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #0f1f4d;
+  border-bottom: 1px solid #d1d5db;
+  padding-bottom: 4px;
+}
+p { margin: 0 0 6px; }
+.cv-list { margin: 0; padding-left: 18px; display: grid; gap: 7px; }
+.cv-tag { color: #4b5563; }
+.cv-tech { font-size: 12px; color: #4b5563; }
+.cv-skills { margin: 0; display: grid; gap: 4px; }
+.cv-skills div { display: grid; grid-template-columns: 190px 1fr; gap: 12px; }
+.cv-skills dt { font-weight: 600; }
+.cv-skills dd { margin: 0; }
+.cv-certs { gap: 3px; }
+.cv-footer { margin-top: 24px; font-size: 11px; color: #6b7280; text-align: center; }
+@media (max-width: 640px) {
+  .cv { margin: 0; padding: 24px 18px; }
+  .cv-contact { text-align: left; }
+  .cv-skills div { grid-template-columns: 1fr; gap: 0; }
+}
+@page { size: A4; margin: 14mm; }
+@media print {
+  body { background: #ffffff; font-size: 11.5px; }
+  .cv { margin: 0; padding: 0; max-width: none; box-shadow: none; }
+  .cv-toolbar { display: none; }
+  a { color: inherit; text-decoration: none; }
+  section, .cv-list li { break-inside: avoid; }
+}

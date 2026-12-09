@@ -77,7 +77,7 @@ export function Home() {
 
         {/* Hero Bottom Ticker */}
         <div className="paper-hero-footer mono">
-          <span>AVAILABLE FOR WORK</span>
+          <span>OPEN TO INTERNSHIPS</span>
           <span>REMOTE-FIRST, WORLDWIDE</span>
           <a href="#doors">SCROLL TO EXPLORE ↓</a>
         </div>

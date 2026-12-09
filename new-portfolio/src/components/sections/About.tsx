@@ -61,6 +61,18 @@ export function About() {
           </dl>
         </div>
       </div>
+      <div className="feature-panel now-panel" aria-labelledby="now-title">
+        <p className="eyebrow mono">NOW · UPDATED {portfolio.now.updated.toUpperCase()}</p>
+        <h3 id="now-title">What I’m up to right now</h3>
+        <dl className="now-grid">
+          {portfolio.now.items.map((item) => (
+            <div key={item.label}>
+              <dt className="mono">{item.label}</dt>
+              <dd>{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
       {portfolio.profile.resume.url && (
         <div className="team-showcase cv-showcase" aria-labelledby="cv-title">
           <div className="cv-showcase-head">
@@ -81,6 +93,9 @@ export function About() {
                 download="Ayan-Kumar-Mondal-CV.pdf"
               >
                 Download <Download size={16} aria-hidden="true" />
+              </a>
+              <a className="cv-button cv-button-secondary" href="/cv.html">
+                Printable web CV <ArrowUpRight size={16} aria-hidden="true" />
               </a>
             </div>
           </div>

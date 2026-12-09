@@ -12,11 +12,16 @@ export function Navbar() {
   const activeSection = useActiveSection();
 
   useEffect(() => {
-    const desktop = window.matchMedia("(min-width: 701px)");
+    const desktop = window.matchMedia("(min-width: 961px)");
     const closeOnResize = () => setOpen(false);
     desktop.addEventListener("change", closeOnResize);
     return () => desktop.removeEventListener("change", closeOnResize);
   }, []);
+
+  useEffect(() => {
+    document.body.classList.toggle("menu-open", open);
+    return () => document.body.classList.remove("menu-open");
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
