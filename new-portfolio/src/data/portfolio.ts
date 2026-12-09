@@ -114,7 +114,7 @@ export const portfolio: Portfolio = {
       title: "BUG BUSTERS: CODE KOLKATA 2026",
       kind: "🏆 Winner · Jadavpur University",
       detail:
-        "Won the 3-hour build challenge at Jadavpur University with Maitri, a community-powered Android safety app.",
+        "Reached the final and won the 3-hour build challenge at Jadavpur University (30 Nov 2026) with Maitri, a community-powered Android safety app.",
     },
     {
       title: "NASA SPACE APPS CHALLENGE 2026 — HALDIA",
@@ -178,6 +178,18 @@ export const portfolio: Portfolio = {
   ],
   certificates: [
     {
+      title: "Bug Busters: Code Kolkata 2026 — Winner",
+      issuer: "Bug Busters · ISDRC, Jadavpur University",
+      kind: "Winner • 30 Nov 2026 • Maitri",
+      image: "/certificates/bug-busters-winner.jpg",
+    },
+    {
+      title: "Bug Busters: Code Kolkata 2026 — Finalist",
+      issuer: "Bug Busters · ISDRC, Jadavpur University",
+      kind: "Finalist • Jadavpur University, Kolkata",
+      image: "/certificates/bug-busters-finalist.jpg",
+    },
+    {
       title: "Hacktoberfest Hack Day Haldia × Voyage — Base to Scaled Project using AI Tools",
       issuer: "Hacktoberfest · MLH",
       kind: "Winner • FUNBOARD Live Whiteboard",
@@ -200,6 +212,18 @@ export const portfolio: Portfolio = {
       issuer: "NPTEL",
       kind: "12 Weeks • 4 Credits • Elite",
       image: "/certificates/nptel-python.jpg",
+    },
+    {
+      title: "Introduction to Programming in C",
+      issuer: "NPTEL · IIT Kanpur",
+      kind: "8 Weeks • 3 Credits • Elite • 60%",
+      image: "/certificates/nptel-intro-c.jpg",
+    },
+    {
+      title: "Problem Solving through Programming in C",
+      issuer: "NPTEL · IIT Kharagpur",
+      kind: "12 Weeks • 4 Credits • 58%",
+      image: "/certificates/nptel-problem-solving-c.jpg",
     },
     {
       title: "The Complete Python Bootcamp: From Zero to Hero in Python",
