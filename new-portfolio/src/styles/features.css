@@ -172,7 +172,9 @@ html.light .contact-form label { color: #111111; }
   font: inherit;
   font-weight: 400;
 }
-.contact-form select option { color: #111111; }
+/* Native dropdown list: match the theme so options are always readable */
+.contact-form select option { background-color: #1c1d22; color: #ededed; }
+html.light .contact-form select option { background-color: #ffffff; color: #111111; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 html.light .contact-form input,
 html.light .contact-form select,
@@ -363,3 +365,13 @@ html.light .door-under-meta { color: #5d5a52; }
 
 /* ---------- Single-page resume preview ---------- */
 .cv-pages.cv-pages-single { grid-template-columns: minmax(0, 560px); justify-content: center; }
+
+/* Native controls (dropdown lists, scrollbars, date pickers, autofill) follow the chosen theme */
+html.dark { color-scheme: dark; }
+html.light { color-scheme: light; }
+
+/* Door plaques: keep the brass light enough that the engraved text reads end to end */
+.door-brass-plaque {
+  background: linear-gradient(135deg, #e0bc5c 0%, #f7e6a1 35%, #d4ad4f 70%, #b8902f 100%);
+}
+.door-brass-plaque .plaque-text { color: #2a1d03; font-weight: 600; }
