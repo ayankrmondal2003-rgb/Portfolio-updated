@@ -15,7 +15,7 @@ export const portfolio: Portfolio = {
     biography:
       "I'm Ayan, a B.Tech CSE (AI & ML) student at Haldia Institute of Technology and a core member of Team 4 LOOPS. After nine hackathons without a win, we kept building — and went on to win Hack4Haldia '26, NASA Space Apps Challenge (Haldia), and Bug Busters: Code Kolkata 2026 at Jadavpur University (with Maitri), plus six finalist runs. Alongside hackathons I've earned NPTEL certifications in C programming (IIT Kanpur, Elite; IIT Kharagpur) and Python. I work across AI, full-stack web development, and IoT, and I enjoy taking an idea from an early sketch to a working product.",
     resume: {
-      url: "/Ayan-Kumar-Mondal-CV.pdf",
+      url: "/Ayan-Kumar-Mondal-Resume.pdf",
     },
   },
   socials: [
@@ -290,7 +290,7 @@ export const portfolio: Portfolio = {
     accessed: "2026-12-06",
     notes: [
       "Authentic portfolio data, project case studies, and credential assets imported directly from the user's live deployed portfolio.",
-      "Two-page CV (PDF, December 2026) linked at /Ayan-Kumar-Mondal-CV.pdf.",
+      "One-page resume (PDF, December 2026) linked at /Ayan-Kumar-Mondal-Resume.pdf; replaced the earlier two-page designed CV on 2026-12-10.",
       "Credential gallery updated with official NPTEL, Udemy, TEJAS, ISRO, and VICODATHON certificates.",
       "Added Bug Busters: Code Kolkata 2026 winner and finalist certificates and NPTEL Introduction to Programming in C (IIT Kanpur) and Problem Solving through Programming in C (IIT Kharagpur) on 2026-12-10.",
       "Hackathon wins, finalist runs, and new projects (AeroAtlas, KARIGAR, MatchVision, FUNBOARD) synced from LinkedIn posts on 2026-12-06.",

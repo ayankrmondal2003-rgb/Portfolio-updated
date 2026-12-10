@@ -360,3 +360,6 @@ html.light .door-under-meta { color: #5d5a52; }
   .doors-corridor-track .door-under-label,
   .doors-corridor-track .door-under-meta { text-align: center; }
 }
+
+/* ---------- Single-page resume preview ---------- */
+.cv-pages.cv-pages-single { grid-template-columns: minmax(0, 560px); justify-content: center; }
