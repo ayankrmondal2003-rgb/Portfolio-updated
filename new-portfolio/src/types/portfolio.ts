@@ -18,6 +18,8 @@ export interface FeaturedProject extends Project {
   category: string;
   screenshot?: { src: string; srcSet?: string; alt: string; width: number; height: number };
   gallery?: { src: string; alt: string; width: number; height: number }[];
+  /** When set, the project's problem, solution, features and architecture are kept private and this note is shown instead. */
+  confidential?: string;
   evidence: {
     summary: string;
     sources: { label: string; url: string }[];

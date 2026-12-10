@@ -34,12 +34,12 @@ export const stories: Story[] = [
     readMinutes: 2,
     project: "maitri",
     summary:
-      "A community-safety Android app, designed in Figma and built during a 3-hour challenge — the decisions that made it work.",
+      "An Android app built during a 3-hour challenge — what it took to win. The app itself stays under wraps for now.",
     body: [
-      "Bug Busters: Code Kolkata 2026 gave us three hours. We wanted to build something that mattered: a personal-safety app for moments when someone can't easily explain where they are or who to call.",
-      "We kept the scope tight. A deliberate three-second press-and-hold SOS avoids accidental alerts. The app finds volunteers within a 1 km radius that moves with the user, alerts an opt-in trusted circle, and only shares exact coordinates after a responder accepts. Incidents close with a server-validated Safety PIN.",
-      "The stack was a native Kotlin Android app designed first in Figma, a FastAPI backend for incidents and location updates, and Firebase for sign-in and push notifications.",
-      "We reached the final and won. The lesson: in a short hackathon, quick decisions and a clear scope beat ambition. Maitri is still a beta prototype — not a certified emergency service — and we treated safety and privacy choices with that in mind.",
+      "Bug Busters: Code Kolkata 2026 gave us three hours to build something that mattered. We picked one real problem and agreed early on what we would not build.",
+      "We split the work so design, Android code and the backend moved in parallel, and kept checking that each piece still served the one problem we had chosen.",
+      "We reached the final and won. The lesson: in a short hackathon, quick decisions and a clear scope beat ambition.",
+      "We keep improving Maitri day by day for another hackathon, so what it does stays under wraps for now — I'll share the full story once that's done.",
     ],
   },
   {

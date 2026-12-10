@@ -40,7 +40,9 @@ export function FeaturedProjectCard({ project }: { project: FeaturedProject }) {
             />
           ))}
           {project.gallery.length > 4 && (
-            <span className="project-thumbs-more mono">+{project.gallery.length - 4}</span>
+            <span className="project-thumbs-more mono">
+              +{project.gallery.length - 4}
+            </span>
           )}
         </a>
       )}
@@ -50,20 +52,29 @@ export function FeaturedProjectCard({ project }: { project: FeaturedProject }) {
         <h3 id={`title-${project.slug}`}>{project.title}</h3>
         <p className="project-description">{project.description}</p>
 
-        <dl className="project-story">
-          <div>
-            <dt>THE PROBLEM</dt>
-            <dd>{project.caseStudy.problem}</dd>
-          </div>
-          <div>
-            <dt>
-              {project.status === "concept"
-                ? "PROPOSED APPROACH"
-                : "THE APPROACH"}
-            </dt>
-            <dd>{project.caseStudy.solution}</dd>
-          </div>
-        </dl>
+        {project.confidential ? (
+          <dl className="project-story">
+            <div>
+              <dt>UNDER WRAPS</dt>
+              <dd>{project.confidential}</dd>
+            </div>
+          </dl>
+        ) : (
+          <dl className="project-story">
+            <div>
+              <dt>THE PROBLEM</dt>
+              <dd>{project.caseStudy.problem}</dd>
+            </div>
+            <div>
+              <dt>
+                {project.status === "concept"
+                  ? "PROPOSED APPROACH"
+                  : "THE APPROACH"}
+              </dt>
+              <dd>{project.caseStudy.solution}</dd>
+            </div>
+          </dl>
+        )}
 
         <div className="project-technologies">
           {project.technologies.length ? (

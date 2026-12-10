@@ -56,6 +56,10 @@ export function ProjectCaseStudy() {
           portfolio.featuredProjects.length
       ]
     : undefined;
+  // A confidential project shows one "under wraps" section in place of sections 01–04.
+  const sectionNumber = (n: number) =>
+    String(project?.confidential && n > 4 ? n - 3 : n).padStart(2, "0");
+
   const jumpTo = (id: string) => {
     const target = dialogRef.current?.querySelector<HTMLElement>(
       `#study-${id}`,
@@ -135,10 +139,14 @@ export function ProjectCaseStudy() {
           <nav className="study-navigation" aria-label="Case study sections">
             {[
               ["overview", "Overview"],
-              ["problem", "Problem"],
-              ["solution", "Solution"],
-              ["features", "Features"],
-              ["architecture", "Architecture"],
+              ...(project.confidential
+                ? [["private", "Under wraps"]]
+                : [
+                    ["problem", "Problem"],
+                    ["solution", "Solution"],
+                    ["features", "Features"],
+                    ["architecture", "Architecture"],
+                  ]),
               ["contribution", "My role"],
               ...(project.gallery?.length ? [["photos", "Photos"]] : []),
               ["evidence", "Sources"],
@@ -159,32 +167,45 @@ export function ProjectCaseStudy() {
             </figure>
           )}
           <div className="case-study-grid">
-            <section id="study-problem" tabIndex={-1}>
-              <h3>01 / Problem</h3>
-              <p>{project.caseStudy.problem}</p>
-            </section>
-            <section id="study-solution" tabIndex={-1}>
-              <h3>02 / Solution</h3>
-              <p>{project.caseStudy.solution}</p>
-            </section>
-            <section id="study-features" tabIndex={-1}>
-              <h3>03 / Key features</h3>
-              <ul>
-                {project.caseStudy.features.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </section>
-            <section id="study-architecture" tabIndex={-1}>
-              <h3>04 / Architecture</h3>
-              <ul>
-                {project.caseStudy.architecture.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </section>
+            {project.confidential ? (
+              <section
+                id="study-private"
+                tabIndex={-1}
+                className="study-private"
+              >
+                <h3>01 / Details under wraps</h3>
+                <p>{project.confidential}</p>
+              </section>
+            ) : (
+              <>
+                <section id="study-problem" tabIndex={-1}>
+                  <h3>01 / Problem</h3>
+                  <p>{project.caseStudy.problem}</p>
+                </section>
+                <section id="study-solution" tabIndex={-1}>
+                  <h3>02 / Solution</h3>
+                  <p>{project.caseStudy.solution}</p>
+                </section>
+                <section id="study-features" tabIndex={-1}>
+                  <h3>03 / Key features</h3>
+                  <ul>
+                    {project.caseStudy.features.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </section>
+                <section id="study-architecture" tabIndex={-1}>
+                  <h3>04 / Architecture</h3>
+                  <ul>
+                    {project.caseStudy.architecture.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </section>
+              </>
+            )}
             <section id="study-stack" tabIndex={-1}>
-              <h3>05 / Technology stack</h3>
+              <h3>{sectionNumber(5)} / Technology stack</h3>
               <div className="project-technologies">
                 {project.technologies.map((tech) => (
                   <TechnologyBadge key={tech}>{tech}</TechnologyBadge>
@@ -197,7 +218,7 @@ export function ProjectCaseStudy() {
               )}
             </section>
             <section id="study-contribution" tabIndex={-1}>
-              <h3>06 / My contribution</h3>
+              <h3>{sectionNumber(6)} / My contribution</h3>
               <p>{project.caseStudy.contribution}</p>
               {project.caseStudy.contributionTodo && (
                 <p className="editable-todo">
@@ -206,16 +227,20 @@ export function ProjectCaseStudy() {
               )}
             </section>
             <section id="study-challenges" tabIndex={-1}>
-              <h3>07 / Challenges</h3>
+              <h3>{sectionNumber(7)} / Challenges</h3>
               <p>{project.caseStudy.challenges}</p>
             </section>
             <section id="study-lessons" tabIndex={-1}>
-              <h3>08 / Lessons learned</h3>
+              <h3>{sectionNumber(8)} / Lessons learned</h3>
               <p>{project.caseStudy.lessons}</p>
             </section>
           </div>
           {project.gallery && project.gallery.length > 0 && (
-            <section id="study-photos" tabIndex={-1} className="case-study-gallery">
+            <section
+              id="study-photos"
+              tabIndex={-1}
+              className="case-study-gallery"
+            >
               <h3>Photos / {project.gallery.length}</h3>
               <div className="study-gallery-grid">
                 {project.gallery.map((photo) => (
@@ -235,7 +260,9 @@ export function ProjectCaseStudy() {
                         loading="lazy"
                         decoding="async"
                       />
-                      <figcaption className="mono muted">{photo.alt}</figcaption>
+                      <figcaption className="mono muted">
+                        {photo.alt}
+                      </figcaption>
                     </figure>
                   </a>
                 ))}
@@ -247,7 +274,7 @@ export function ProjectCaseStudy() {
             tabIndex={-1}
             className="case-study-evidence"
           >
-            <h3>09 / Source & verification</h3>
+            <h3>{sectionNumber(9)} / Source & verification</h3>
             <p>{project.evidence.summary}</p>
             <p className="mono muted">Reviewed {project.evidence.checked}</p>
             <div className="case-study-resources">
@@ -267,7 +294,7 @@ export function ProjectCaseStudy() {
                   {source.label} <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
               ))}
-              {!project.repository && (
+              {!project.repository && !project.confidential && (
                 <p className="editable-todo">
                   TODO: Add a verified repository or demo link.
                 </p>

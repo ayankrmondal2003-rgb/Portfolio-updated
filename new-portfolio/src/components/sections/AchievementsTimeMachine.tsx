@@ -32,7 +32,7 @@ const MILESTONES: Milestone[] = [
     organization: "NASA Space Apps • MLH Hacktoberfest • Jadavpur University",
     location: "Haldia & Kolkata, West Bengal",
     points: [
-      "Bug Busters: Code Kolkata 2026 (Jadavpur University, 30 Nov): Reached the final, then won the 3-hour build challenge with Maitri, an Android community-safety app.",
+      "Bug Busters: Code Kolkata 2026 (Jadavpur University, 30 Nov): Reached the final, then won the 3-hour build challenge with Maitri, an Android app.",
       "NASA Space Apps Challenge 2026 — Haldia: Winners with AeroAtlas, a Mars exploration & EVA planning simulator (36 hours).",
       "Hack4Haldia '26 (MLH × Voyage): First win, with FUNBOARD — plus the “Base to Scaled Project using AI Tools” award.",
       "Hack Day Haldia × GRID Community (MLH Hacktoberfest): Special Mention for Type.e.",

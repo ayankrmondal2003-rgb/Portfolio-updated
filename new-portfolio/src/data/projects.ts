@@ -6,7 +6,6 @@ const aeroAtlas = `${githubUser}/AeroAtlas`;
 const setu = `${githubUser}/SETU`;
 const karigar = `${githubUser}/karigar-web`;
 const meghdrishti = `${githubUser}/Meghdrishti`;
-const maitri = `${githubUser}/Maitri-app`;
 const funboard = `${githubUser}/Voyage-Hack4Haldia-26_TEAM-B`;
 const matchvision = `${githubUser}/MatchVision-Codevoyage_2`;
 const interviewer = `${githubUser}/Vibecodethon`;
@@ -82,13 +81,14 @@ export const featuredProjects: FeaturedProject[] = [
     slug: "maitri",
     areas: ["android", "award"],
     title: "Maitri",
-    category: "Android Community Safety App",
+    category: "Android App · Under Wraps",
     description:
-      "A community-powered Android personal-safety app — “Here for you. Safety, together.” Winner of Bug Busters: Code Kolkata 2026 at Jadavpur University.",
-    status: "prototype",
+      "An Android app built by Team 4 LOOPS in three hours — winner of Bug Busters: Code Kolkata 2026 at Jadavpur University. It's being improved day by day, and the details are under wraps while it competes in an upcoming hackathon.",
+    status: "in-progress",
     statusLabel: "🏆 Bug Busters, Jadavpur — Winner",
-    technologies: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
-    repository: maitri,
+    technologies: ["Kotlin", "Android"],
+    confidential:
+      "Maitri is being updated continuously, day by day, as it gets ready for an upcoming hackathon — so its features, design and code are private for now. I'm happy to walk through it in an interview.",
     screenshot: {
       src: "/projects/maitri.webp",
       alt: "Maitri running on a laptop during Bug Busters: Code Kolkata 2026 at Jadavpur University.",
@@ -102,37 +102,19 @@ export const featuredProjects: FeaturedProject[] = [
     ],
     evidence: {
       summary:
-        "Winning project at Bug Busters: Code Kolkata 2026, Jadavpur University (3-hour build) with Team 4 LOOPS. Features checked against the project README.",
-      sources: [
-        { label: "Project README", url: `${maitri}/blob/main/README.md` },
-        { label: "Figma design", url: "https://www.figma.com/design/Tsvh9SuF1INsZyS7EEnTFr/maitri?node-id=0-1" },
-        { label: "LinkedIn post", url: linkedInActivity },
-      ],
-      checked: "2026-12-06",
+        "Winning project at Bug Busters: Code Kolkata 2026, Jadavpur University (3-hour build) with Team 4 LOOPS. The repository and design are private until after its next hackathon.",
+      sources: [{ label: "LinkedIn post", url: linkedInActivity }],
+      checked: "2026-12-10",
     },
     caseStudy: {
-      problem:
-        "In an emergency, a person may struggle to explain where they are, reach trusted contacts, or find someone nearby who can help — and a static alert doesn't follow a person who is moving.",
-      solution:
-        "A native Android app built around a deliberate three-second SOS, a moving 1 km nearby-responder radius, an opt-in trusted circle, and privacy-controlled location sharing.",
-      features: [
-        "Three-second press-and-hold SOS to avoid accidental alerts.",
-        "Discovers available volunteers within a moving 1,000 m radius.",
-        "Opt-in trusted circle that receives alerts and authorised location updates.",
-        "Precise coordinates released only after a responder explicitly accepts.",
-        "Incidents closed with a server-validated Safety PIN.",
-      ],
-      architecture: [
-        "Native Android app written in Kotlin, designed first in Figma.",
-        "FastAPI backend for incidents, responders, and location updates.",
-        "Firebase for identity and push notifications.",
-      ],
+      problem: "Kept private until after its next hackathon.",
+      solution: "Kept private until after its next hackathon.",
+      features: [],
+      architecture: [],
       contribution:
         "Co-built with Team 4 LOOPS (Arpan Biswas, Aritra Adak, Aritra Pal) — Maitri won Bug Busters: Code Kolkata 2026 at Jadavpur University.",
-      challenges:
-        "Building something meaningful in just 3 hours while keeping safety and privacy decisions sensible.",
-      lessons:
-        "Quick decisions, clear scope, and teamwork win short hackathons. Maitri is a beta prototype, not a certified emergency service.",
+      challenges: "Going from idea to a working Android app in just three hours.",
+      lessons: "Quick decisions, clear scope, and teamwork win short hackathons.",
     },
   },
   {

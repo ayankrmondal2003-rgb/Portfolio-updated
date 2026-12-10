@@ -94,7 +94,7 @@ export const portfolio: Portfolio = {
       category: "Mobile development",
       technologies: ["Kotlin", "Jetpack Compose", "Android", "Firebase", "FastAPI"],
       evidence:
-        "Native Android safety app Maitri — winner at Bug Busters, Jadavpur University — with a three-second SOS, a moving 1 km responder radius, and push alerts.",
+        "Native Android app Maitri, built in Kotlin — winner at Bug Busters, Jadavpur University.",
     },
     {
       category: "Development tools & DevOps",
@@ -114,7 +114,7 @@ export const portfolio: Portfolio = {
       title: "BUG BUSTERS: CODE KOLKATA 2026",
       kind: "🏆 Winner · Jadavpur University",
       detail:
-        "Reached the final and won the 3-hour build challenge at Jadavpur University (30 Nov 2026) with Maitri, a community-powered Android safety app.",
+        "Reached the final and won the 3-hour build challenge at Jadavpur University (30 Nov 2026) with Maitri, an Android app (details under wraps for now).",
     },
     {
       title: "NASA SPACE APPS CHALLENGE 2026 — HALDIA",

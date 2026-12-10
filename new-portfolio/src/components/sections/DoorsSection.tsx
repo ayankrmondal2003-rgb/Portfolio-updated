@@ -148,22 +148,21 @@ const DOORS_DATA: DisciplineDoor[] = [
     doorTrim: "#612712",
     doorWallShadow: "rgba(163, 72, 39, 0.4)",
     plaqueText: "APP DEVELOPER",
-    subtitle: "NATIVE ANDROID, FROM FIGMA TO A WINNING APP",
+    subtitle: "NATIVE ANDROID, BUILT TO WIN",
     checklist: [
       "Won Bug Busters at Jadavpur University with Maitri",
       "Native Android in Kotlin",
-      "FastAPI & Firebase backends",
-      "Real-time location: a moving 1 km responder radius",
+      "Idea to working app in a 3-hour challenge",
+      "Still improving day by day",
       "Designed in Figma before development",
     ],
     projects: [
       {
-        title: "Maitri — Safety, Together",
-        category: "NATIVE ANDROID • 🏆 BUG BUSTERS, JADAVPUR UNIVERSITY — WINNER",
+        title: "Maitri",
+        category: "ANDROID APP • 🏆 BUG BUSTERS, JADAVPUR UNIVERSITY — WINNER",
         description:
-          "Community-powered personal-safety app with a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and Safety-PIN incident closure. Designed in Figma, built by Team 4 LOOPS.",
-        tags: ["Kotlin", "Android", "FastAPI", "Firebase", "Figma"],
-        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
+          "Built by Team 4 LOOPS in a 3-hour challenge, and the winner at Jadavpur University. It's being updated day by day, and the details are under wraps while it competes in an upcoming hackathon.",
+        tags: ["Kotlin", "Android"],
         image: "/projects/maitri.webp",
       },
     ],
@@ -181,8 +180,7 @@ const DOORS_DATA: DisciplineDoor[] = [
       "Figma screens & prototypes before development",
       "Separate Tourist, Vendor & Admin journeys in SETU",
       "Bilingual, accessible marketplace interfaces",
-      "A deliberate three-second SOS hold in Maitri",
-      "Figma designs carried through to a prize-winning Android app",
+      "Discovery map, festival calendar & vendor messaging",
     ],
     projects: [
       {
@@ -194,15 +192,6 @@ const DOORS_DATA: DisciplineDoor[] = [
         demoUrl: "https://setu-k66w.onrender.com",
         image: "/projects/setu.webp",
         repoUrl: "https://github.com/ayankrmondal2003-rgb/SETU",
-      },
-      {
-        title: "Maitri — Designing for an Emergency",
-        category: "MOBILE UX • FIGMA TO ANDROID • 🏆 BUG BUSTERS WINNER",
-        description:
-          "Designed in Figma first: a three-second SOS hold, a moving 1 km nearby-responder radius, an opt-in trusted circle, and a Safety-PIN to close an incident — then built natively for Android.",
-        tags: ["Figma", "Mobile UX", "Prototyping", "Android"],
-        repoUrl: "https://github.com/ayankrmondal2003-rgb/Maitri-app",
-        image: "/projects/maitri.webp",
       },
       {
         title: "CartGuard — Smart Checkout Assistant",
