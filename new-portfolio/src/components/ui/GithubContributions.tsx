@@ -305,8 +305,8 @@ export function GithubContributions({ username = "ayankrmondal2003-rgb" }: Githu
               <span className="metric-lbl mono">Repositories</span>
             </div>
             <div className="metric-box">
-              <span className="metric-val">4×</span>
-              <span className="metric-lbl mono">Hackathon wins</span>
+              <span className="metric-val">5×</span>
+              <span className="metric-lbl mono">Wins in 2026</span>
             </div>
           </div>
 

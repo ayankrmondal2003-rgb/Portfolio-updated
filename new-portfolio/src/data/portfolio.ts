@@ -6,14 +6,14 @@ const source = "https://portfolio-ayankumar.vercel.app";
 export const portfolio: Portfolio = {
   profile: {
     name: "Ayan Kumar Mondal",
-    role: "AI / ML Developer · 4× Hackathon Winner",
+    role: "AI / ML Developer · 5× Winner",
     education: "B.Tech CSE (AI & ML)",
     institution: "Haldia Institute of Technology",
     educationYears: "2025–2029",
     location: "Tamluk, West Bengal, India",
     email: "ayankr.mondal2003@gmail.com",
     biography:
-      "I'm Ayan, a B.Tech CSE (AI & ML) student at Haldia Institute of Technology and a core member of Team 4 LOOPS. After nine hackathons without a win, we kept building — and went on to win Hack4Haldia '26, NASA Space Apps Challenge (Haldia), and Bug Busters: Code Kolkata 2026 at Jadavpur University (with Maitri), plus six finalist runs. Alongside hackathons I've earned NPTEL certifications in C programming (IIT Kanpur, Elite; IIT Kharagpur) and Python. I work across AI, full-stack web development, and IoT, and I enjoy taking an idea from an early sketch to a working product.",
+      "I'm Ayan, a B.Tech CSE (AI & ML) student at Haldia Institute of Technology and a core member of Team 4 LOOPS. After nine hackathons without a win, we kept building — and went on to win Hack4Haldia '26, NASA Space Apps Challenge (Haldia), Bug Busters: Code Kolkata 2026 at Jadavpur University (with Maitri), and the business pitch at the Space Robotics & Microwave Technology Summit (Anibotix Robotics × NASA JPL) with AeroAtlas 2.0, plus six finalist runs. Alongside hackathons I've earned NPTEL certifications in C programming (IIT Kanpur, Elite; IIT Kharagpur) and Python. I work across AI, full-stack web development, and IoT, and I enjoy taking an idea from an early sketch to a working product.",
     resume: {
       url: "/Ayan-Kumar-Mondal-Resume.pdf",
     },
@@ -110,6 +110,12 @@ export const portfolio: Portfolio = {
     },
   ],
   achievements: [
+    {
+      title: "SPACE ROBOTICS & MICROWAVE TECHNOLOGY SUMMIT — BUSINESS PITCH",
+      kind: "🏆 Winner · Anibotix Robotics × NASA JPL",
+      detail:
+        "Won the business pitch competition with AeroAtlas 2.0 at the Space Robotics & Microwave Technology Summit, organised by Anibotix Robotics Private Limited in association with NASA (JPL), on 19 Dec 2026. Chief guest: Dr. Goutam Chattopadhyay.",
+    },
     {
       title: "BUG BUSTERS: CODE KOLKATA 2026",
       kind: "🏆 Winner · Jadavpur University",
@@ -260,7 +266,7 @@ export const portfolio: Portfolio = {
     updated: "December 2026",
     items: [
       { label: "STUDYING", value: "Second year, B.Tech CSE (AI & ML) at Haldia Institute of Technology" },
-      { label: "LATEST WIN", value: "Bug Busters: Code Kolkata 2026 at Jadavpur University, with Maitri (30 Nov 2026)" },
+      { label: "LATEST WIN", value: "AeroAtlas 2.0 won the Space Robotics & Microwave Technology Summit business pitch — Anibotix Robotics × NASA JPL (19 Dec 2026)" },
       { label: "RECENTLY COMPLETED", value: "NPTEL Introduction to Programming in C (IIT Kanpur, Elite) and Problem Solving through Programming in C (IIT Kharagpur)" },
       { label: "LOOKING FOR", value: "An AI/ML or software engineering internship" },
     ],
@@ -268,7 +274,7 @@ export const portfolio: Portfolio = {
   team: {
     name: "4 LOOPS",
     details:
-      "Four friends building, learning, and competing together — 4× hackathon winners and 6× finalists in 2026.",
+      "Four friends building, learning, and competing together — 5× winners and 6× finalists in 2026.",
     members: ["Arpan Biswas", "Ayan Kumar Mondal", "Aritra Adak", "Aritra Pal"],
   },
   experience: [
@@ -293,6 +299,7 @@ export const portfolio: Portfolio = {
       "One-page resume (PDF, December 2026) linked at /Ayan-Kumar-Mondal-Resume.pdf; replaced the earlier two-page designed CV on 2026-12-10.",
       "Credential gallery updated with official NPTEL, Udemy, TEJAS, ISRO, and VICODATHON certificates.",
       "Added Bug Busters: Code Kolkata 2026 winner and finalist certificates and NPTEL Introduction to Programming in C (IIT Kanpur) and Problem Solving through Programming in C (IIT Kharagpur) on 2026-12-10.",
+      "Added the Space Robotics & Microwave Technology Summit business pitch win (19 Dec 2026) from LinkedIn on 2026-12-21.",
       "Hackathon wins, finalist runs, and new projects (AeroAtlas, KARIGAR, MatchVision, FUNBOARD) synced from LinkedIn posts on 2026-12-06.",
     ],
   },

@@ -35,7 +35,7 @@ const DOORS_DATA: DisciplineDoor[] = [
     plaqueText: "WEB DEVELOPER",
     subtitle: "FULL-STACK WEB APPS, FROM IDEA TO LIVE SITE",
     checklist: [
-      "2 hackathon wins: AeroAtlas (NASA Space Apps Haldia) & FUNBOARD (Hack4Haldia '26)",
+      "3 wins: AeroAtlas (NASA Space Apps Haldia), AeroAtlas 2.0 (Anibotix × NASA JPL pitch) & FUNBOARD (Hack4Haldia '26)",
       "Special Mention for Type.e at Hack Day Haldia × GRID",
       "SETU reached the final 30 of 750+ teams at TEJAS India 2026",
       "React, TypeScript, Node.js, Express & Three.js",
@@ -51,6 +51,16 @@ const DOORS_DATA: DisciplineDoor[] = [
         demoUrl: "https://aeroatlas.onrender.com",
         image: "/projects/aeroatlas.webp",
         repoUrl: "https://github.com/ayankrmondal2003-rgb/AeroAtlas",
+      },
+      {
+        title: "AeroAtlas 2.0 — Planet Exploration Platform",
+        category: "3D WEB & ANDROID APP • 🏆 ANIBOTIX × NASA JPL PITCH WINNER",
+        description:
+          "Solar system to Mars and the Moon's south pole: NASA-derived 3D terrain, Marswalk and Moonwalk route planning, first-person helmet views and a narrated Story Mode in three languages.",
+        tags: ["JavaScript", "Three.js", "Python", "Capacitor"],
+        demoUrl: "https://aero-atlas.pages.dev",
+        image: "/projects/aeroatlas-2.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/AeroAtlas-2.0",
       },
       {
         title: "FUNBOARD — Live Whiteboard",

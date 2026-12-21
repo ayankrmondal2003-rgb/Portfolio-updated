@@ -3,6 +3,7 @@ import type { FeaturedProject } from "../types/portfolio";
 const githubUser = "https://github.com/ayankrmondal2003-rgb";
 const typeE = `${githubUser}/Typing-Speed-Trainer`;
 const aeroAtlas = `${githubUser}/AeroAtlas`;
+const aeroAtlas2 = `${githubUser}/AeroAtlas-2.0`;
 const setu = `${githubUser}/SETU`;
 const karigar = `${githubUser}/karigar-web`;
 const meghdrishti = `${githubUser}/Meghdrishti`;
@@ -584,6 +585,98 @@ export const featuredProjects: FeaturedProject[] = [
         "Managing LLM hallucinations during technical evaluations and optimizing latency for real-time conversational interaction.",
       lessons:
         "Gained significant expertise in prompt chaining, latency reduction for conversational AI, and building resilient async backends under 48-hour pressure.",
+    },
+  },
+  {
+    id: "10",
+    slug: "aeroatlas-2",
+    areas: ["web", "award"],
+    title: "AeroAtlas 2.0",
+    category: "Planet Exploration & EVA Planning Platform",
+    description:
+      "AeroAtlas grown into a full planet-exploration platform: start in the solar system, land on Mars or the Moon's south pole, plan a terrain- and oxygen-aware EVA, then walk it in first person. Pitched by Team 4 LOOPS to win the Space Robotics & Microwave Technology Summit business pitch (Anibotix Robotics × NASA JPL, 19 Dec 2026).",
+    status: "deployed",
+    statusLabel: "🏆 Anibotix × NASA JPL Pitch — Winner",
+    technologies: [
+      "JavaScript",
+      "Three.js",
+      "WebGL",
+      "Vite",
+      "Python",
+      "Capacitor",
+      "Cloudflare Pages",
+    ],
+    repository: aeroAtlas2,
+    demo: "https://aero-atlas.pages.dev",
+    screenshot: {
+      src: "/projects/aeroatlas-2.webp",
+      srcSet:
+        "/projects/aeroatlas-2-640.webp 640w, /projects/aeroatlas-2-800.webp 800w, /projects/aeroatlas-2.webp 1200w",
+      alt: "AeroAtlas 2.0 opening screen: the Sun and eight planets in orbit, with Mars and the Moon as explorable worlds.",
+      width: 1200,
+      height: 621,
+    },
+    gallery: [
+      {
+        src: "/projects/gallery/aeroatlas-2/01.webp",
+        alt: "Marswalk planner: terrain-aware route across Jezero Crater with the readiness gauge and elevation profile.",
+        width: 1400,
+        height: 756,
+      },
+      {
+        src: "/projects/gallery/aeroatlas-2/02.webp",
+        alt: "First-person helmet view on Mars with suit oxygen and navigation telemetry.",
+        width: 1400,
+        height: 646,
+      },
+      {
+        src: "/projects/gallery/aeroatlas-2/03.webp",
+        alt: "Lunar south pole terrain mapped from NASA LOLA elevation and LROC photo mosaics.",
+        width: 1400,
+        height: 724,
+      },
+      {
+        src: "/projects/gallery/aeroatlas-2/04.webp",
+        alt: "Moonwalk planner showing the gentlest-slope route between stops at a south-pole site.",
+        width: 1400,
+        height: 724,
+      },
+    ],
+    evidence: {
+      summary:
+        "Presented at the Anibotix Space Tech Summit & Business Pitch Challenge on 19 Dec 2026, where Team 4 LOOPS won. Features checked against the project README; the live demo runs on Cloudflare Pages.",
+      sources: [
+        { label: "Project README", url: `${aeroAtlas2}/blob/main/README.md` },
+        { label: "LinkedIn post", url: linkedInActivity },
+      ],
+      checked: "2026-12-21",
+    },
+    caseStudy: {
+      problem:
+        "A scientifically interesting destination is not automatically a feasible EVA target. A straight line on a map can't show climbing effort, oxygen use or the reserve needed to return — and planetary datasets usually need specialist desktop GIS tools to explore.",
+      solution:
+        "One browser and Android app that goes solar system → planet → site → helmet view on Mars and the Moon, plans routes against explicit EVA assumptions, and lets students, educators and enthusiasts see why a plan is ready, cautionary or no-go.",
+      features: [
+        "Solar system on the current date, zooming into Mars (Jezero Crater, HiRISE) or four lunar south-pole sites (LOLA + LROC).",
+        "Terrain- and oxygen-aware A* routing for Marswalks and Moonwalks, with return and rover walkback checks.",
+        "First-person helmet view with simulated suit oxygen, metabolic power and navigation.",
+        "Narrated Story Mode in English, Hindi and Bengali, ending with a quiz for school students.",
+        "Mission Ops route comparison, Solar Shield radiation scenarios and printable mission reports.",
+        "Archived Perseverance MEDA weather and NASA DONKI solar advisories, kept separate and clearly labelled.",
+        "Works without an account; optional school sign-in and cloud workspaces with roles.",
+      ],
+      architecture: [
+        "Client-side JavaScript built with Vite; Three.js / WebGL renders planets, terrain and overlays.",
+        "Python pipeline (rasterio, NumPy, SciPy) prepares NASA-derived heightmaps and imagery.",
+        "IndexedDB mission journal; optional Firebase, Supabase or SSOJet for sign-in and cloud saves.",
+        "Cloudflare Pages + Functions host the site; Capacitor builds the Android app via GitHub Actions.",
+      ],
+      contribution:
+        "Co-built with Team 4 LOOPS, extending our NASA Space Apps project into a multi-world platform, and presented it in the winning business pitch.",
+      challenges:
+        "Keeping large Mars and Moon datasets smooth on phones as well as laptops, while staying honest about missing data and the limits of an educational model.",
+      lessons:
+        "A strong product is only half of a pitch — how clearly you present the vision, the users and the plan decides how it is received.",
     },
   },
 ];

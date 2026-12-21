@@ -15,14 +15,14 @@ export interface Story {
 export const stories: Story[] = [
   {
     slug: "nine-losses-four-wins",
-    title: "Nine hackathons without a win, then four in a row",
+    title: "Nine hackathons without a win, then five wins",
     date: "December 2026",
     readMinutes: 2,
     summary:
       "How Team 4 LOOPS kept building after nine hackathons without a win — and what changed once the wins started.",
     body: [
       "Team 4 LOOPS is four friends: Arpan Biswas, Aritra Adak, Aritra Pal and me. We entered nine hackathons before we won one. Each time we shipped something, learned what didn't land, and signed up for the next.",
-      "The first win came at Hack4Haldia '26 (MLH × Voyage) with FUNBOARD, a live AI-assisted whiteboard. It also took the “Base to Scaled Project using AI Tools” award. After that came a Special Mention for Type.e at Hack Day Haldia × GRID, the NASA Space Apps Challenge (Haldia) with AeroAtlas, and Bug Busters: Code Kolkata 2026 at Jadavpur University with Maitri.",
+      "The first win came at Hack4Haldia '26 (MLH × Voyage) with FUNBOARD, a live AI-assisted whiteboard. It also took the “Base to Scaled Project using AI Tools” award. After that came a Special Mention for Type.e at Hack Day Haldia × GRID, the NASA Space Apps Challenge (Haldia) with AeroAtlas, Bug Busters: Code Kolkata 2026 at Jadavpur University with Maitri, and then a business pitch win with AeroAtlas 2.0 at the Space Robotics & Microwave Technology Summit (Anibotix Robotics × NASA JPL) — where we learned that presenting a vision matters as much as building it.",
       "Alongside the wins we reached six finals and finalist rounds — TEJAS India (final 30 of 750+), CodeVoyage (top 35 of 850+), Build with Bharat 2.0 (top 50 of 1500+), Hackyard at IIT Guwahati, and the ISRO Bharatiya Antariksh Hackathon pre-finals.",
       "The biggest lesson: persistence and teamwork mattered as much as the code. The projects that won weren't our most complicated ones — they were the ones with the clearest problem and a demo that worked end to end.",
     ],
