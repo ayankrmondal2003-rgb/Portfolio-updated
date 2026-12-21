@@ -4,6 +4,7 @@ const githubUser = "https://github.com/ayankrmondal2003-rgb";
 const typeE = `${githubUser}/Typing-Speed-Trainer`;
 const aeroAtlas = `${githubUser}/AeroAtlas`;
 const aeroAtlas2 = `${githubUser}/AeroAtlas-2.0`;
+const bookloop = `${githubUser}/Bookloop`;
 const setu = `${githubUser}/SETU`;
 const karigar = `${githubUser}/karigar-web`;
 const meghdrishti = `${githubUser}/Meghdrishti`;
@@ -594,7 +595,7 @@ export const featuredProjects: FeaturedProject[] = [
     title: "AeroAtlas 2.0",
     category: "Planet Exploration & EVA Planning Platform",
     description:
-      "AeroAtlas grown into a full planet-exploration platform: start in the solar system, land on Mars or the Moon's south pole, plan a terrain- and oxygen-aware EVA, then walk it in first person. Pitched by Team 4 LOOPS to win the Space Robotics & Microwave Technology Summit business pitch (Anibotix Robotics × NASA JPL, 19 Dec 2026).",
+      "A planet-exploration and EVA planning platform: start in the solar system, land on Mars or the Moon's south pole, plan a terrain- and oxygen-aware EVA, then walk it in first person. Pitched by Team 4 LOOPS to win the Space Robotics & Microwave Technology Summit business pitch (Anibotix Robotics × NASA JPL, 19 Dec 2026).",
     status: "deployed",
     statusLabel: "🏆 Anibotix × NASA JPL Pitch — Winner",
     technologies: [
@@ -672,11 +673,90 @@ export const featuredProjects: FeaturedProject[] = [
         "Cloudflare Pages + Functions host the site; Capacitor builds the Android app via GitHub Actions.",
       ],
       contribution:
-        "Co-built with Team 4 LOOPS, extending our NASA Space Apps project into a multi-world platform, and presented it in the winning business pitch.",
+        "Co-built with Team 4 LOOPS as a multi-world exploration platform for Mars and the Moon, and presented it in the winning business pitch.",
       challenges:
         "Keeping large Mars and Moon datasets smooth on phones as well as laptops, while staying honest about missing data and the limits of an educational model.",
       lessons:
         "A strong product is only half of a pitch — how clearly you present the vision, the users and the plan decides how it is received.",
+    },
+  },
+  {
+    id: "11",
+    slug: "bookloop",
+    areas: ["web"],
+    title: "BookLoop",
+    category: "Campus Textbook Swap",
+    description:
+      "A campus marketplace that gives used textbooks a second semester. Students sell, exchange or donate books before winter break, buyers inspect four photos of the actual copy, and both meet on campus to confirm the handover with a QR code. Built for AWS Winter Hacks and running live on AWS.",
+    status: "deployed",
+    statusLabel: "AWS Winter Hacks · Live on AWS",
+    technologies: ["JavaScript", "Python", "AWS Lambda", "API Gateway", "DynamoDB", "Cognito", "S3"],
+    repository: bookloop,
+    demo: "https://1ivlqtpu90.execute-api.ap-southeast-2.amazonaws.com/",
+    screenshot: {
+      src: "/projects/bookloop.webp",
+      srcSet: "/projects/bookloop-640.webp 640w, /projects/bookloop-800.webp 800w, /projects/bookloop.webp 1200w",
+      alt: "BookLoop front page: “Give your textbooks a second semester” over a library scene with a featured book.",
+      width: 1200,
+      height: 750,
+    },
+    gallery: [
+      {
+        src: "/projects/gallery/bookloop/01.webp",
+        alt: "Campus overview in light mode: subject mix, asking prices and guides for buyers and sellers.",
+        width: 1265,
+        height: 712,
+      },
+      {
+        src: "/projects/gallery/bookloop/02.webp",
+        alt: "Engineering catalogue in dark mode with textbook covers, prices and demo listings.",
+        width: 1265,
+        height: 712,
+      },
+      {
+        src: "/projects/gallery/bookloop/03.webp",
+        alt: "Book details for a demo copy of Aerospace Structures with its sample price and pickup button.",
+        width: 1280,
+        height: 720,
+      },
+      {
+        src: "/projects/gallery/bookloop/04.webp",
+        alt: "Requesting a campus pickup on a phone: meeting point, date and time.",
+        width: 550,
+        height: 1013,
+      },
+    ],
+    evidence: {
+      summary:
+        "Built for AWS Winter Hacks. Listing-to-pickup, two-way chat and wishlist alerts were verified on the live AWS deployment; features checked against the project README.",
+      sources: [{ label: "Project README", url: `${bookloop}/blob/main/README.md` }],
+      checked: "2026-12-21",
+    },
+    caseStudy: {
+      problem:
+        "When students leave campus for winter break, textbooks sit unused for months. A buyer planning next semester needs to know the copy is the right edition in usable condition — and that they can collect it before the seller leaves.",
+      solution:
+        "A campus swap where sellers photograph the actual copy, buyers request a daytime pickup at a public spot, and both inspect the book in person before confirming the handover with a QR code. Payment, if any, happens face to face.",
+      features: [
+        "Sell, exchange or donate a book or a set, with course and semester filters.",
+        "Four-photo listings with in-browser blur and darkness checks, plus ISBN scanning and lookup.",
+        "Price guide from comparable completed sales, with condition-based fallbacks.",
+        "Pickup requests with per-request chat, wishlist alerts and QR-verified handovers.",
+        "Ratings after a verified handover, reporting and moderation.",
+        "English, Bengali and Hindi; light and dark mode; installable on phones.",
+      ],
+      architecture: [
+        "Vanilla JavaScript front end served through API Gateway.",
+        "Python Lambda functions; DynamoDB conditional writes prevent double reservations.",
+        "Cognito email accounts with JWT-protected private routes; photos in a private S3 bucket.",
+        "Deployed with AWS SAM in Sydney; SQLite local server and Playwright UI tests.",
+      ],
+      contribution:
+        "Built BookLoop for AWS Winter Hacks — product design, front end, AWS back end and tests — with coding assistance from OpenAI Codex and Claude Code.",
+      challenges:
+        "Keeping reservations consistent when several buyers request the same copy, and protecting privacy in photos and chat without blocking a simple flow.",
+      lessons:
+        "Designing around real-world trust — inspecting in person, QR handovers, clear limits — matters as much as the code in a marketplace.",
     },
   },
 ];

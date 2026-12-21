@@ -63,6 +63,16 @@ const DOORS_DATA: DisciplineDoor[] = [
         repoUrl: "https://github.com/ayankrmondal2003-rgb/AeroAtlas-2.0",
       },
       {
+        title: "BookLoop — Campus Textbook Swap",
+        category: "SERVERLESS WEB APP • AWS WINTER HACKS",
+        description:
+          "Campus marketplace to sell, exchange or donate used textbooks, with photo-checked listings, pickup chat and QR-verified handovers — live on AWS.",
+        tags: ["JavaScript", "Python", "AWS Lambda", "DynamoDB"],
+        demoUrl: "https://1ivlqtpu90.execute-api.ap-southeast-2.amazonaws.com/",
+        image: "/projects/bookloop.webp",
+        repoUrl: "https://github.com/ayankrmondal2003-rgb/Bookloop",
+      },
+      {
         title: "FUNBOARD — Live Whiteboard",
         category: "COLLABORATIVE WEB APP • 🏆 HACK4HALDIA '26 WINNER",
         description:
